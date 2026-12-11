@@ -60,7 +60,7 @@
 </tr>
 <tr>
 <td>사용 통계 — Firebase Analytics</td>
-<td>앱 인스턴스 ID(앱 설치마다 붙는 무작위 번호 — 광고 ID 아님), 게임이 보내는 이벤트 3가지(하루 마감: 게임 속 일차·규모 단계·손님 수 / 규모 단계 오름 / 보상형 광고를 끝까지 봄), 기기 등급·규모 단계·게임 언어, 앱 실행·화면·세션, 기기 정보, 대략적 위치(국가·도시 수준), <strong>Google Play 구매 이벤트(상품 ID·상품 이름·가격·통화)</strong></td>
+<td>앱 인스턴스 ID(앱 설치마다 붙는 무작위 번호 — 광고 ID 아님), 게임이 보내는 이벤트 4가지(하루 마감: 게임 속 일차·규모 단계·손님 수 / 규모 단계 오름 / 보상형 광고를 끝까지 봄 / 앱 내 구매 완료: 상품 ID 만 — 금액·결제 정보 없음), 기기 등급·규모 단계·게임 언어, 앱 실행·화면·세션, 기기 정보, 대략적 위치(국가·도시 수준), <strong>Google Play 구매 이벤트(상품 ID·상품 이름·가격·통화)</strong></td>
 <td>게임 개선(어디서 막히는지·어떤 기기에서 무거운지), 확장·결제가 공정한지 확인</td>
 <td>이벤트 단위 데이터 <strong>2개월</strong> 뒤 자동 삭제(개인을 알아볼 수 없는 합계 통계는 남을 수 있음)</td>
 </tr>
@@ -72,7 +72,7 @@
 </tr>
 <tr>
 <td>결제 — Google Play 결제</td>
-<td>결제 수단·Google 계정 등 결제 정보는 Google 이 처리하며 개발자는 받지 않습니다. 게임은 상품 ID·구매 확인 값(구매 토큰)만 받아 기기 안에 지급 기록을 남깁니다</td>
+<td>결제 수단·Google 계정 등 결제 정보는 Google 이 처리하며 개발자는 받지 않습니다. 게임은 상품 ID·구매 확인 값(구매 토큰)만 받아 기기 안에 지급 기록(비소모성 이용권은 마지막 보유 여부)을 남깁니다</td>
 <td>상품 지급·중복 지급 방지</td>
 <td>기기 안 기록은 앱 삭제 시까지 / Google 쪽은 Google 정책에 따름</td>
 </tr>
@@ -231,7 +231,7 @@
 </tr>
 <tr>
 <td>Usage statistics — Firebase Analytics</td>
-<td>App-instance ID (a random number per install — not the advertising ID), three events sent by the Game (day close: in-game day, zoo stage, guest count / stage up / rewarded ad watched to the end), device tier, zoo stage, game language, app opens, screens and sessions, device info, approximate location (country/city level), <strong>Google Play purchase events (product ID, name, price, currency)</strong></td>
+<td>App-instance ID (a random number per install — not the advertising ID), four events sent by the Game (day close: in-game day, zoo stage, guest count / stage up / rewarded ad watched to the end / in-app purchase completed: product ID only — no amount or payment details), device tier, zoo stage, game language, app opens, screens and sessions, device info, approximate location (country/city level), <strong>Google Play purchase events (product ID, name, price, currency)</strong></td>
 <td>Improving the Game (where players get stuck, which devices struggle), checking that expansion and purchases are fair</td>
 <td>Event-level data deleted automatically after <strong>2 months</strong> (aggregated statistics that cannot identify anyone may remain)</td>
 </tr>
@@ -243,7 +243,7 @@
 </tr>
 <tr>
 <td>Purchases — Google Play Billing</td>
-<td>Payment details (payment method, Google account) are processed by Google; the developer does not receive them. The Game receives only the product ID and a purchase token and keeps a delivery record on your device</td>
+<td>Payment details (payment method, Google account) are processed by Google; the developer does not receive them. The Game receives only the product ID and a purchase token and keeps a delivery record (for the non-consumable pass, the last ownership state) on your device</td>
 <td>Delivering items, preventing double delivery</td>
 <td>On-device record until uninstall / Google side per Google's policy</td>
 </tr>
