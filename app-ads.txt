@@ -3,6 +3,9 @@ ownerdomain=kimssss.github.io
 # AdMob (Google) — direct publisher line for com.haeoreumzoo.game
 google.com, pub-4842739814843687, DIRECT, f08c47fec0942fa0
 
+# Magnite DV+ — SDK 없는 입찰(AdMob 미디에이션), Magnite 안내 2026-12-13
+rubiconproject.com, 22884, DIRECT, 0bfd66d529a55807
+
 # Unity Ads — direct seller for this account (Unity Monetization dashboard, 2026-12-13)
 unity.com, 13690006, DIRECT, 96cabb5fbdde37a7
 
