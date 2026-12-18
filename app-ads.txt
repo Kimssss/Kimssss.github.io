@@ -9,6 +9,10 @@ rubiconproject.com, 22884, DIRECT, 0bfd66d529a55807
 # Unity Ads — direct seller for this account (Unity Monetization dashboard, 2026-12-13)
 unity.com, 13690006, DIRECT, 96cabb5fbdde37a7
 
+# Liftoff Monetize (Vungle) — direct publisher lines (Liftoff dashboard app-ads.txt validation, 2026-12-18)
+vungle.com, 6b2310883256b06918157087, DIRECT, c107d686becd2d77
+liftoff.ai, 6b2310883256b06918157087, DIRECT, c107d686becd2d77
+
 # Unity Ads authorized resellers (Unity Monetization dashboard, 2026-12-13)
 adwmg.com, 159512, RESELLER, c9688a22012618e7
 appads.in, 106246, RESELLER
