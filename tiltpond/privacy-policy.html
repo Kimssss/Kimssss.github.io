@@ -25,7 +25,7 @@
 <nav><a href="#ko">한국어</a><a href="#en">English</a></nav>
 <section id="ko">
 <h2>한국어</h2>
-<p><strong>시행일: 2026-12-20</strong></p>
+<p><strong>시행일: 2026-12-22</strong></p>
 <p>기우뚱 연못(이하 "게임")의 개발자(이하 "개발자")는 「개인정보 보호법」 등 관련 법령을 지키며, 이 방침으로 게임이 어떤 정보를 어떻게 다루는지 알려 드립니다.</p>
 <h3>A. 한눈에 보기</h3>
 <ul>
@@ -93,8 +93,8 @@
 </ul>
 <h3>C-2. 사용 통계·오류 보고 (Google Firebase) — 동의와 끄는 법</h3>
 <ul>
-<li><strong>기본값</strong>: 게임은 Google 동의 모드를 쓰며, 시작할 때 동의 신호의 기본값은 모두 "거부"입니다. 광고 동의 창 결과를 확인한 뒤에야 사용 통계 저장을 켭니다.</li>
-<li><strong>동의가 필요한 지역</strong>: Google 동의 창에서 동의하기 전에는 사용 통계(Analytics)를 저장하지 않습니다(식별자 없이 동의 상태 같은 신호만 보내질 수 있습니다). 거부하면 사용 통계는 저장되지 않으며 게임 기능에는 아무 차이가 없습니다. 설정 → "광고 개인정보 설정"에서 언제든 다시 바꿀 수 있습니다.</li>
+<li><strong>기본값</strong>: 게임은 Google 동의 모드를 쓰며, 광고에 쓰이는 동의 신호의 기본값은 모두 "거부"입니다. 사용 통계 저장은 0.1.6 판부터 처음 켤 때 허용으로 시작합니다(그 전 판은 광고 동의 확인 뒤에 켭니다). 광고 ID 는 통계에 모으지 않습니다.</li>
+<li><strong>동의가 필요한 지역</strong>: 이 게임은 유럽경제지역(EEA)과 영국에 배포하지 않습니다. 그런 지역에서 게임을 켜면 동의가 필요한 지역인지 확인하는 즉시 사용 통계 저장을 끄고, Google 동의 창에서 동의해야 다시 켭니다(확인하기 전 짧은 동안 "처음 실행" 같은 기록이 보내질 수 있습니다). 거부하면 그 뒤 사용 통계는 저장되지 않으며 게임 기능에는 아무 차이가 없습니다. 설정 → "광고 개인정보 설정"에서 언제든 다시 바꿀 수 있습니다.</li>
 <li><strong>그 밖의 지역</strong>: 동의 창이 필요 없는 지역에서는 사용 통계 저장을 허용합니다. 원하지 않으면 앱을 삭제해 주세요(삭제하면 기기의 앱 인스턴스 ID 도 지워지고, 다시 설치하면 새 번호가 붙습니다). 인터넷을 끄고 해도 게임은 그대로 할 수 있으며 그동안은 아무것도 보내지 않습니다. 이미 보낸 기록의 삭제는 E절의 방법으로 요청하실 수 있습니다.</li>
 <li><strong>오류 보고(Crashlytics)</strong>: 앱이 꺼지거나 오류가 날 때 원인을 찾는 데 꼭 필요해(앱 안정성에 대한 정당한 이익) 모든 지역에서 켜져 있습니다. 기기 모델·OS·크래시 스택 같은 오류 내용과 기기 정보만 보내며 90일 뒤 지워집니다. 원하지 않으면 앱을 삭제해 주세요.</li>
 </ul>
@@ -194,7 +194,7 @@
 </section>
 <section id="en">
 <h2>English</h2>
-<p><strong>Effective date: 2026-12-20</strong></p>
+<p><strong>Effective date: 2026-12-22</strong></p>
 <p>The developer of Tilt Pond (the "Game") explains in this policy what information the Game handles and how.</p>
 <h3>A. Summary</h3>
 <ul>
@@ -263,8 +263,8 @@
 </ul>
 <h3>C-2. Usage statistics and crash reports (Google Firebase) — consent and how to turn them off</h3>
 <ul>
-<li><strong>Default</strong>: the Game uses Google Consent Mode, and every consent signal starts as "denied". Analytics storage is turned on only after the result of the ad consent check is known.</li>
-<li><strong>Regions that require consent</strong>: until you consent in Google's consent form, usage statistics (Analytics) are not stored (only signals without identifiers, such as your consent state, may be sent). If you decline, statistics stay unstored and the Game works exactly the same. You can change this any time via Settings → "Ad privacy settings". Legal basis: consent.</li>
+<li><strong>Default</strong>: the Game uses Google Consent Mode, and every ad-related consent signal starts as "denied". From version 0.1.6, usage-statistics storage starts as allowed on first launch (earlier versions turn it on after the ad consent check). Statistics do not collect the advertising ID.</li>
+<li><strong>Regions that require consent</strong>: the Game is not distributed in the European Economic Area or the United Kingdom. If you open it in such a region, usage-statistics storage is turned off as soon as the Game finds that consent is required, and is turned on again only if you consent in Google's consent form (records such as "first open" may be sent in the short time before that check). If you decline, statistics are not stored from then on and the Game works exactly the same. You can change this any time via Settings → "Ad privacy settings". Legal basis: consent.</li>
 <li><strong>Other regions</strong>: where no consent form is required, usage statistics are allowed. Legal basis where applicable: legitimate interest in improving the Game. To stop them, uninstall the app (this deletes the app-instance ID; a reinstall gets a new one). You can also play offline, in which case nothing is sent. To have data already sent deleted, see E.</li>
 <li><strong>Crash reports (Crashlytics)</strong> are on in all regions because they are needed to find why the app crashes or errors. Legal basis: legitimate interest in app stability. Only error details (such as device model, OS and crash stack) are sent, and they are deleted after 90 days. To stop them, uninstall the app.</li>
 </ul>
