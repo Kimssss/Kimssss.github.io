@@ -1,3 +1,5 @@
 # 앱 모음 페이지 https://kimssss.github.io/apps/
 - `?app=<패키지 끝 이름>`(예 `?app=comhwal`) → 그 앱이 맨 위 「영상에 나온 앱」. 모르는 이름이면 보통 화면. 유튜브 댓글이 이 주소를 쓴다(kit/yt).
-- 새 앱 공개: `apps.tsv` 한 줄 → `python3 apps/make.py` → push.
+- 말: 한국어·영어·일본어·스페인어·중국어(번체·간체). 폰·브라우저 언어를 따르고 `?lang=ja` 로 정할 수도 있다. 그 말로 된 앱을 먼저 보이고, 그 말이 없는 앱은 영어로.
+- 일·스·중 앱 이름과 한 줄은 `names.tsv` — `pull.py` 가 각 저장소의 스토어 글에서 가져오고, **스토어에 그 이름으로 공개된 언어만** 넣는다. 손으로 고치지 않는다.
+- 새 앱 공개: `apps.tsv` 한 줄. 새 앱이나 새 언어 판 공개: `python3 apps/pull.py && python3 apps/make.py && python3 apps/test_apps.py` → push.
