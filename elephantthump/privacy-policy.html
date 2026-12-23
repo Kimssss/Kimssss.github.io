@@ -37,7 +37,7 @@
 <h3>B. 처리하는 정보·목적·보유 기간</h3>
 <h4>B-1. 기기 안에만 저장되는 정보 (개발자에게 전송되지 않음)</h4>
 <ul>
-<li>게임 진행: 최고 점수, 오늘의 판 기록과 이어서 한 날 수, 모은 팥과 찐빵 가게 물건, 별(판을 시작할 때 쓰는 것) 수와 채워지는 시각, 처음 안내를 본 기록, 진행 중인 판(판에 쌓인 찐빵·다음에 나올 찐빵·남은 수·모은 도장·점수 등 — 다시 켜면 그 판에서 이어 하기 위함)</li>
+<li>게임 진행: 최고 점수, 오늘의 판 기록과 이어서 한 날 수, 모은 팥과 찐빵 가게 물건, 잔치 상에서 받은 접시와 지금 갈 상 번호, 별(판을 시작할 때 쓰는 것) 수와 채워지는 시각, 처음 안내를 본 기록, 진행 중인 판(판에 쌓인 찐빵·다음에 나올 찐빵·남은 수·모은 도장·점수 등 — 다시 켜면 그 판에서 이어 하기 위함)</li>
 <li>설정: 화면 언어, 소리·진동 켜기</li>
 <li>저장 방식: 진행이 바뀔 때·일정 주기마다·앱이 내려갈 때 자동으로 저장하며, 메뉴의 "지금 저장"으로 직접 저장할 수도 있습니다. 저장할 때는 임시 파일에 먼저 쓴 뒤 바꿔 끼우고, 직전 저장본 한 벌(.bak)을 기기 안에 백업으로 둡니다.</li>
 <li>광고 기록: 처음 설치한 시각, 실행 횟수, 보상형 광고를 본 횟수와 시각 등 — 하루에 볼 수 있는 수를 세는 데만 쓰입니다</li>
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td>사용 통계 — Google Firebase Analytics</td>
-<td>앱 인스턴스 ID(앱 설치마다 붙는 무작위 번호 — 광고 ID 아님), 게임이 보내는 이벤트(판 시작·끝·점수·안내 단계·찐빵 가게 물건 들이기·별 쓰기와 채우기·판 중에 나간 때·광고 보상 등 숫자 이벤트. 매개변수는 <strong>숫자뿐</strong>), 기기 등급·게임 언어, 앱 실행·세션·화면 방향, 기기 정보(기종·OS 버전·언어), 대략적 위치(국가·도시 수준)</td>
+<td>앱 인스턴스 ID(앱 설치마다 붙는 무작위 번호 — 광고 ID 아님), 게임이 보내는 이벤트(판 시작·끝·점수·안내 단계·찐빵 가게 물건 들이기·별 쓰기와 채우기·잔치 상 번호와 받은 접시 수·판 중에 나간 때·광고 보상 등 숫자 이벤트. 매개변수는 <strong>숫자뿐</strong>), 기기 등급·게임 언어, 앱 실행·세션·화면 방향, 기기 정보(기종·OS 버전·언어), 대략적 위치(국가·도시 수준)</td>
 <td>게임 개선(어디서 그만두는지·어떤 판이 너무 어려운지·어떤 기기에서 무거운지), 광고 횟수가 지나치지 않은지 확인</td>
 <td>이벤트 단위 데이터 <strong>2개월</strong> 뒤 자동 삭제(개인을 알아볼 수 없는 합계 통계는 남을 수 있음)</td>
 </tr>
@@ -83,7 +83,7 @@
 <li><strong>보상형 광고</strong>: 이용자가 "광고 보고 …" 버튼을 눌러야만 나옵니다. 끝까지 보면 그 버튼에 적힌 보상을 받습니다.</li>
 <li><strong>배너 광고</strong>: 찐빵 가게와 기록 창을 열었을 때 화면 맨 아래 한 줄에만 나옵니다. 판을 하는 화면에는 나오지 않습니다.</li>
 <li><strong>전면 광고</strong>(화면을 덮는 광고)는 없습니다. 누르지 않았는데 저절로 화면을 덮는 광고는 나오지 않습니다.</li>
-<li>판이 꽉 찼을 때는 자리를 비우고 이어 하는 버튼이 나옵니다. 모은 팥을 쓰거나 광고를 보는 것 가운데 고를 수 있고, 한 판에 한 번입니다. 고르지 않고 판을 끝내도 됩니다. 다른 광고 형식을 더하게 되면 이 방침에 먼저 적습니다.</li>
+<li>판이 꽉 찼을 때는 자리를 비우고 이어 하는 버튼이 나옵니다(잔치 상에서 수를 다 썼을 때는 몇 수를 더 받는 버튼). 모은 팥을 쓰거나 광고를 보는 것 가운데 고를 수 있고, 한 판에 한 번입니다. 고르지 않고 판을 끝내도 됩니다. 다른 광고 형식을 더하게 되면 이 방침에 먼저 적습니다.</li>
 <li>광고를 보지 않아도 게임을 끝까지 할 수 있습니다. 광고를 건너뛰거나 중간에 닫아도 잃는 것은 없습니다. 광고를 불러오지 못하면 기다리지 않고 그대로 이어집니다.</li>
 <li>광고 요청은 모든 연령에 맞는 광고(최대 광고 콘텐츠 등급 G)로 제한하며, 아동 대상 서비스로 광고를 요청하지 않습니다.</li>
 <li><strong>동의가 필요한 지역</strong>: 광고를 불러오기 전에 Google 의 동의 창(UMP)을 보여 줍니다. 맞춤 광고는 이 동의 선택에 따르며, 선택에 따라 맞춤이 아닌 광고나 제한적 광고만 보이거나, 광고가 보이지 않을 수 있습니다. 광고가 보이지 않아도 게임은 그대로 진행됩니다.</li>
@@ -206,7 +206,7 @@
 <h3>B. Information, purposes and retention</h3>
 <h4>B-1. Stored only on your device (never sent to the developer)</h4>
 <ul>
-<li>Game progress: best score, Daily run record and streak of days, collected beans and shop items, the number of stars (used to start a run) and when they refill, which tips you have seen, and the run in progress (the buns on the board, the buns coming next, moves left, stamps collected, score and so on — so you can pick up the same run after reopening the Game)</li>
+<li>Game progress: best score, Daily run record and streak of days, collected beans and shop items, plates earned at feast tables and which table comes next, the number of stars (used to start a run) and when they refill, which tips you have seen, and the run in progress (the buns on the board, the buns coming next, moves left, stamps collected, score and so on — so you can pick up the same run after reopening the Game)</li>
 <li>Settings: display language, sound and vibration on/off</li>
 <li>How saving works: the Game saves automatically when progress changes, at regular intervals and when the app goes to the background, and you can also save manually with "Save now" in the menu. Each save is written to a temporary file first and then swapped in, and the previous save is kept on the device as a backup copy (.bak).</li>
 <li>Ad record: first install time, number of launches, how many rewarded ads were watched and when, and the like — used only to count the daily limit</li>
@@ -231,7 +231,7 @@
 </tr>
 <tr>
 <td>Usage statistics — Google Firebase Analytics</td>
-<td>App-instance ID (a random number per install — not the advertising ID), events sent by the Game (numeric events such as run start and end, score, tutorial step, shop items bought, stars used and refilled, leaving during a run and ad rewards. Parameters are <strong>numbers only</strong>), device tier and game language, app opens, sessions and screen orientation, device info (model, OS version, language), approximate location (country/city level)</td>
+<td>App-instance ID (a random number per install — not the advertising ID), events sent by the Game (numeric events such as run start and end, score, tutorial step, shop items bought, stars used and refilled, feast table number and plates earned, leaving during a run and ad rewards. Parameters are <strong>numbers only</strong>), device tier and game language, app opens, sessions and screen orientation, device info (model, OS version, language), approximate location (country/city level)</td>
 <td>Improving the Game (where players stop, which runs are too hard, which devices struggle), checking that ads are not too frequent</td>
 <td>Event-level data deleted automatically after <strong>2 months</strong> (aggregated statistics that cannot identify anyone may remain)</td>
 </tr>
@@ -252,7 +252,7 @@
 <li><strong>Rewarded ads</strong>: shown only when you tap a "Watch ad …" button. Watching to the end gives the reward shown on that button.</li>
 <li><strong>Banner ads</strong>: appear only as one line at the very bottom of the screen while the shop or records page is open. They are not shown on the play screen.</li>
 <li><strong>Interstitial ads</strong> (full-screen ads) are not used. No ad ever covers the screen unless you tapped for it.</li>
-<li>When the board fills up, the Game offers to clear some space so you can keep going. You can pay with collected beans or choose to watch an ad, once per run, or simply end the run. If other ad formats are added, they will be described in this policy first.</li>
+<li>When the board fills up, the Game offers to clear some space so you can keep going (at a feast table, it offers a few more moves when they run out). You can pay with collected beans or choose to watch an ad, once per run, or simply end the run. If other ad formats are added, they will be described in this policy first.</li>
 <li>The whole Game can be played to the end without watching any ad. Skipping or closing an ad early never takes anything away. If an ad fails to load, the Game simply continues without waiting.</li>
 <li>Ad requests are limited to content suitable for all ages (maximum ad content rating G), and the Game does not request ads as a child-directed service.</li>
 <li><strong>Regions that require consent</strong>: Google's consent form (UMP) is shown before ads load. Personalized ads follow your choices there; depending on them you may see only non-personalized or limited ads, or no ads at all. The Game works the same either way.</li>
