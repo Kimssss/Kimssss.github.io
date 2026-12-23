@@ -1,0 +1,22 @@
+# pull.py 가 쓴다 — 손으로 고치지 않음(원본은 각 저장소의 store/listing)
+# 패키지	언어	이름	한 줄
+sunnyroll	ja	ひだまりころりん：花の道パズル	花 パズルを会員登録なしで。ちがう花を並べて、ねぼすけアルマジロをひなたへころりん
+sunnyroll	es	Rodando al Sol: Flores	Rompecabezas de flores sin registro: arma un camino y rueda un armadillo al sol
+sunnyroll	zh_TW	陽光骨碌碌：花路益智遊戲	益智遊戲，免註冊。鋪一條花路，把愛睡覺的犰狳骨碌碌滾進陽光裡
+sunnyroll	zh_CN	阳光骨碌碌：花路益智游戏	益智游戏，无需注册。铺一条花路，把爱睡觉的犰狳骨碌碌滚进阳光里
+elephantthump	ja	あんまんドスン：積み上げマージパズル	マージパズルを会員登録なしで。あんまんを大きく育てて、持ち上げてドスン！　山ごとぺたんこにつぶそう
+elephantthump	es	Panecito Pum: Apila y Fusiona	Fusionar números sin registro: haz crecer un panecito, levántalo y ¡pum!
+elephantthump	zh_TW	豆沙包咚咚：疊疊合成遊戲	合成遊戲，免註冊。把包子養大，舉起來，咚！一整疊一次壓扁
+elephantthump	zh_CN	豆沙包咚咚：叠叠合成游戏	合成游戏，无需注册。把包子养大，举起来，咚！一整叠一次压扁
+wombattopple	ja	ウォンバットのドミノ塔：数字マージ	数字のマージパズルを会員登録なしで。塔を高く積んで、おしりでドン！　ドミノのように倒そう
+wombattopple	es	Wombat Tumbatorres: Números	Fusionar números sin registro: apila torres y túmbalas en fila como dominó
+wombattopple	zh_TW	袋熊推推塔：數字合成遊戲	數字合成遊戲，免註冊。把塔疊高，用屁股一撞，像骨牌一樣整排倒下
+wombattopple	zh_CN	袋熊推推塔：数字合成游戏	数字合成游戏，无需注册。把塔叠高，用屁股一撞，像多米诺一样整排倒下
+game	ja	ひので動物園：社長兼飼育員の経営シミュレーション	3D動物園ゲーム、会員登録なし。受け継いだ小さな動物園で動物をお世話し、職員を雇って大きくしていく
+game	es	Zoo Amanecer: simulador de zoo	Juego de zoológico en 3D sin registro: hereda un zoo, cuida animales y contrata
+game	zh_TW	旭日動物園：老闆兼保育員模擬經營	3D動物園模擬遊戲，免註冊：接手一座小動物園，親手照顧動物、僱用員工，一步步成為動物園大亨
+game	zh_CN	旭日动物园：老板兼饲养员模拟经营	3D动物园经营游戏，无需注册：接手一座小动物园，亲手照料动物、招聘员工，一步步做大
+hedgehog	ja	トゲまめ食堂：ハリネズミの料理＆経営ゲーム	ハリネズミの屋台ゲーム、会員登録なし。小さな屋台を食堂に育て、常連の物語を聞いて、路地に明かりを灯そう
+hedgehog	es	Fonda Frijolito Púas: Cocina	Juego de cocina y restaurante sin registro: un erizo, su fonda y sus habituales
+hedgehog	zh_TW	蝟豆豆小館：刺蝟餐廳經營料理遊戲	療癒刺蝟遊戲，免註冊：從小餐車起步，做料理、經營餐廳，聆聽熟客的故事，點亮整條小巷
+hedgehog	zh_CN	猬豆豆食堂：刺猬餐厅经营烹饪游戏	温馨餐厅经营游戏，无需注册：刺猬老板从小吃车起步，聆听常客的故事，点亮整条小巷
