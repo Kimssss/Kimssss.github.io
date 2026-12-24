@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""apps.tsv(ko·en) + names.tsv(일·스·중 — pull.py 가 씀) → index.html · 아이콘(i/<패키지>.png 192px, 스토어 og:image). 쓰기: python3 apps/make.py"""
+"""apps.tsv(ko·en) + names.tsv(pull.py 가 씀) + ui.json(화면 글) → index.html · 아이콘(i/<패키지>.png 192px, 스토어 og:image). 쓰기: python3 apps/make.py"""
 import html, json, os, re, subprocess, urllib.request as u
 D = os.path.dirname(os.path.abspath(__file__)); e = html.escape
 rows = [l.rstrip("\n").split("\t") for l in open(D + "/apps.tsv", encoding="utf-8") if l.strip() and l[0] != "#"]
@@ -24,6 +24,7 @@ UI = {
  "zh_CN": {"Solo-Made Apps": "一个人做的 App", "Try one and tell me what you think. I'll keep improving it.": "欢迎试玩并告诉我你的意见，我会继续改进", "Games": "游戏", "Exam prep": "考试练习", "From the video": "视频中的 App",
         "Exam prep (Korean)": "考试练习（仅韩文）", "Get": "获取", "All apps are free with ads, for Android. The exam apps are not affiliated with any exam organizer.": "全部都是含广告的免费 Android App。考试类 App 与任何考试主办方无关。"},
 }
+UI.update(json.load(open(D + "/ui.json", encoding="utf-8")))      # 나머지 언어(12-24 사용자 "이것도 다국어 필요해 os언어에 맞는걸로")
 WORDS = json.dumps({k: {"ui": UI[k], "apps": NAMES.get(k, {})} for k in UI}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 def card(r):
     return f'''<a class="app" data-app="{r[0]}" href="https://play.google.com/store/apps/details?id=com.haeoreumzoo.{r[0]}"><img src="i/{r[0]}.png" alt="" width="72" height="72"><span class="t"><b data-en="{e(r[4])}">{e(r[2])}</b><small data-en="{e(r[5])}">{e(r[3])}</small></span><span class="go" data-en="Get">받기</span></a>'''
@@ -46,7 +47,7 @@ h2{{font-size:1.15rem;margin:28px 0 12px;color:var(--sun)}}section{{scroll-margi
 a:focus-visible{{outline:3px solid #fff;outline-offset:3px}}.app:active{{transform:scale(.985)}}
 #picked{{grid-column:1/-1}}#picked .app{{background:#33437a;border:2px solid var(--sun);padding:16px}}#picked img{{width:96px;height:96px}}#picked b{{font-size:1.25rem}}#picked .go{{background:var(--sun);color:var(--on)}}
 footer{{color:var(--sub);font-size:.88rem;margin-top:30px}}
-@media(max-width:379px){{.app,#picked .app{{flex-wrap:wrap;row-gap:8px}}.app img,#picked img{{width:52px;height:52px}}.t{{flex:1 1 calc(100% - 66px)}}.go{{margin-left:66px}}}}
+@media(max-width:379px){{.app,#picked .app{{flex-wrap:wrap;row-gap:8px}}.app img,#picked img{{width:52px;height:52px}}.t{{flex:1 1 calc(100% - 66px)}}.go{{margin-inline-start:66px}}}}
 @media(min-width:760px){{main{{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}}header,nav,footer{{grid-column:1/-1}}}}
 @media(prefers-reduced-motion:no-preference){{html{{scroll-behavior:smooth}}}}
 </style></head><body><main>
@@ -62,11 +63,11 @@ footer{{color:var(--sub);font-size:.88rem;margin-top:30px}}
 // 보는 사람 말로: 주소의 ?lang= → 폰·브라우저 언어. 그 말로 된 앱을 먼저 보이고, 그 말이 없는 앱은 영어로.
 var W={WORDS};
 function pick(langs){{for(var i=0;i<langs.length;i++){{var l=String(langs[i]).replace(/_/g,"-").toLowerCase(),a=l.split("-")[0];
-if(a==="zh")return /hant|-(tw|hk|mo)\\b/.test(l)&&!/hans/.test(l)?"zh_TW":"zh_CN";if(["ko","en","ja","es"].indexOf(a)>=0)return a}}return "en"}}
+if(a==="zh")return /hant|-(tw|hk|mo)\\b/.test(l)&&!/hans/.test(l)?"zh_TW":"zh_CN";a={{iw:"he",pt:"pt_BR",tl:"fil","in":"id"}}[a]||a;if(a==="ko"||a==="en"||W[a])return a}}return "en"}}
 (function(){{var q=new URLSearchParams(location.search).get("lang"),n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"ko"],l=pick(q?[q]:n);
-if(l==="ko")return;var w=W[l]||{{ui:{{}},apps:{{}}}};document.documentElement.lang={{zh_TW:"zh-Hant",zh_CN:"zh-Hans"}}[l]||l;
+if(l==="ko")return;var w=W[l]||{{ui:{{}},apps:{{}}}};document.documentElement.lang={{zh_TW:"zh-Hant",zh_CN:"zh-Hans",pt_BR:"pt-BR"}}[l]||l;if(["ar","he","ur"].indexOf(l)>=0)document.documentElement.dir="rtl";
 document.querySelectorAll("[data-en]").forEach(function(x){{x.textContent=w.ui[x.dataset.en]||x.dataset.en}});document.title=document.querySelector("h1").textContent;
-document.querySelectorAll(".app").forEach(function(c){{var a=w.apps[c.dataset.app],t=c.querySelector(".t");if(a){{t.children[0].textContent=a[0];t.children[1].textContent=a[1]}}else t.lang="en"}});
+document.querySelectorAll(".app").forEach(function(c){{var a=w.apps[c.dataset.app],t=c.querySelector(".t");if(a){{t.children[0].textContent=a[0];t.children[1].textContent=a[1]}}else{{t.lang="en";t.dir="ltr"}}}});
 document.querySelectorAll("section").forEach(function(s){{var last=s.querySelector("h2");s.querySelectorAll(".app").forEach(function(c){{if(w.apps[c.dataset.app]){{last.after(c);last=c}}}})}})}})();
 </script></body></html>
 ''')
