@@ -15,13 +15,13 @@ for l in open(D + "/names.tsv", encoding="utf-8"):
         p, lang, name, line = l.rstrip("\n").split("\t"); NAMES.setdefault(lang, {})[p] = [name, line]
 # 화면 글 — 열쇠는 영어 글(data-en). 새 언어는 여기 한 칸 + pull.py 의 LANGS + 아래 pick()
 UI = {
- "ja": {"Solo-Made Apps": "ひとりでつくるアプリ", "Try one and tell me what you think. I'll keep improving it.": "遊んでみて、感想を聞かせてください。改善に役立てます", "Games": "ゲーム", "Exam prep": "試験対策", "From the video": "動画のアプリ",
+ "ja": {"For kids": "小さい子向け", "Solo-Made Apps": "ひとりでつくるアプリ", "Try one and tell me what you think. I'll keep improving it.": "遊んでみて、感想を聞かせてください。改善に役立てます", "Games": "ゲーム", "Exam prep": "試験対策", "From the video": "動画のアプリ",
         "Exam prep (Korean)": "試験対策（韓国語のみ）", "Get": "入手", "All apps are free with ads, for Android. The exam apps are not affiliated with any exam organizer.": "すべてAndroid向けの、広告つき無料アプリです。試験対策アプリは試験の主催団体とは関係ありません。"},
- "es": {"Solo-Made Apps": "Apps hechas en solitario", "Try one and tell me what you think. I'll keep improving it.": "Prueba una y cuéntame qué opinas: con eso las voy mejorando", "Games": "Juegos", "Exam prep": "Exámenes", "From the video": "La app del video",
+ "es": {"For kids": "Para niños pequeños", "Solo-Made Apps": "Apps hechas en solitario", "Try one and tell me what you think. I'll keep improving it.": "Prueba una y cuéntame qué opinas: con eso las voy mejorando", "Games": "Juegos", "Exam prep": "Exámenes", "From the video": "La app del video",
         "Exam prep (Korean)": "Exámenes (en coreano)", "Get": "Obtener", "All apps are free with ads, for Android. The exam apps are not affiliated with any exam organizer.": "Todas las apps son gratis, con anuncios, para Android. Las de exámenes no tienen relación con ningún organizador de exámenes."},
- "zh_TW": {"Solo-Made Apps": "一個人做的 App", "Try one and tell me what you think. I'll keep improving it.": "歡迎試玩並告訴我你的意見，我會繼續改進", "Games": "遊戲", "Exam prep": "考試練習", "From the video": "影片中的 App",
+ "zh_TW": {"For kids": "給小小孩", "Solo-Made Apps": "一個人做的 App", "Try one and tell me what you think. I'll keep improving it.": "歡迎試玩並告訴我你的意見，我會繼續改進", "Games": "遊戲", "Exam prep": "考試練習", "From the video": "影片中的 App",
         "Exam prep (Korean)": "考試練習（僅韓文）", "Get": "取得", "All apps are free with ads, for Android. The exam apps are not affiliated with any exam organizer.": "全部都是含廣告的免費 Android App。考試類 App 與任何考試主辦單位無關。"},
- "zh_CN": {"Solo-Made Apps": "一个人做的 App", "Try one and tell me what you think. I'll keep improving it.": "欢迎试玩并告诉我你的意见，我会继续改进", "Games": "游戏", "Exam prep": "考试练习", "From the video": "视频中的 App",
+ "zh_CN": {"For kids": "给小小孩", "Solo-Made Apps": "一个人做的 App", "Try one and tell me what you think. I'll keep improving it.": "欢迎试玩并告诉我你的意见，我会继续改进", "Games": "游戏", "Exam prep": "考试练习", "From the video": "视频中的 App",
         "Exam prep (Korean)": "考试练习（仅韩文）", "Get": "获取", "All apps are free with ads, for Android. The exam apps are not affiliated with any exam organizer.": "全部都是含广告的免费 Android App。考试类 App 与任何考试主办方无关。"},
 }
 UI.update(json.load(open(D + "/ui.json", encoding="utf-8")))      # 나머지 언어(12-24 사용자 "이것도 다국어 필요해 os언어에 맞는걸로")
@@ -31,15 +31,15 @@ def card(r):
 sec = lambda i, ko, en: f'<section id="{i}"><h2 data-en="{en}">{ko}</h2>' + "\n".join(card(r) for r in rows if r[1] == i.rstrip("s")) + "</section>"
 open(D + "/index.html", "w", encoding="utf-8").write(f'''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>혼자만드는앱 · Solo-Made Apps</title><meta name="description" content="혼자 만드는 게임과 시험 공부 앱 모음">
-<meta property="og:title" content="혼자만드는앱"><meta property="og:description" content="혼자 만드는 게임과 시험 공부 앱"><meta property="og:image" content="https://kimssss.github.io/apps/i/me.png">
+<title>혼자만드는앱 · Solo-Made Apps</title><meta name="description" content="혼자 만드는 게임·유아·시험 공부 앱 모음">
+<meta property="og:title" content="혼자만드는앱"><meta property="og:description" content="혼자 만드는 게임·유아·시험 공부 앱"><meta property="og:image" content="https://kimssss.github.io/apps/i/me.png">
 <style>
 :root{{--bg:#1c2748;--card:#273459;--ink:#fff;--sub:#b9c3df;--sun:#ffc845;--on:#1c2748}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.45}}:lang(ko){{word-break:keep-all}}
 main{{max-width:960px;margin:0 auto;padding:28px 18px 56px}}
 header{{display:flex;align-items:center;gap:16px;margin-bottom:22px}}header img{{border-radius:50%}}
 h1{{font-size:1.6rem;margin:0}}header p{{margin:4px 0 0;color:var(--sub)}}
-nav{{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:8px}}nav a{{background:var(--sun);color:var(--on);font-weight:700;text-decoration:none;text-align:center;padding:14px 8px;border-radius:14px}}
+nav{{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}}nav a{{flex:1 1 28%;min-width:max-content;max-width:100%;background:var(--sun);color:var(--on);font-weight:700;text-decoration:none;text-align:center;padding:14px 8px;border-radius:14px}}
 h2{{font-size:1.15rem;margin:28px 0 12px;color:var(--sun)}}section{{scroll-margin-top:8px}}
 .app{{display:flex;align-items:center;gap:14px;background:var(--card);color:inherit;text-decoration:none;border-radius:18px;padding:12px;margin-bottom:10px}}
 .app img{{border-radius:16px;flex:none;box-shadow:0 0 0 1px #ffffff2e}}.t{{flex:1;min-width:0}}.t b{{display:block;font-size:1.08rem;overflow-wrap:anywhere}}.t small{{display:block;color:var(--sub);font-size:.9rem;margin-top:2px}}
@@ -52,9 +52,10 @@ footer{{color:var(--sub);font-size:.88rem;margin-top:30px}}
 @media(prefers-reduced-motion:no-preference){{html{{scroll-behavior:smooth}}}}
 </style></head><body><main>
 <header><img src="i/me.png" alt="" width="76" height="76"><div><h1 data-en="Solo-Made Apps">혼자만드는앱</h1><p data-en="Try one and tell me what you think. I'll keep improving it.">써 보고 의견 주시면 개선할게요</p></div></header>
-<nav><a href="#games" data-en="Games">게임</a><a href="#exams" data-en="Exam prep">시험 공부</a></nav>
+<nav><a href="#games" data-en="Games">게임</a><a href="#kids" data-en="For kids">유아</a><a href="#exams" data-en="Exam prep">시험 공부</a></nav>
 <section id="picked" hidden><h2 data-en="From the video">영상에 나온 앱</h2></section>
 {sec("games", "게임", "Games")}
+{sec("kids", "유아", "For kids")}
 {sec("exams", "시험 공부", "Exam prep (Korean)")}
 <footer data-en="All apps are free with ads, for Android. The exam apps are not affiliated with any exam organizer.">모두 안드로이드 앱이고, 광고가 있는 무료 앱이에요. 시험 앱은 시험을 주관하는 기관과 관계없어요.</footer>
 </main><script>

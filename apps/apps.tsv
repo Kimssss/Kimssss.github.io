@@ -1,5 +1,5 @@
 # 모음 페이지 앱 목록 — 새 앱이 공개되면 한 줄 더하고 `python3 apps/make.py` (아이콘은 스토어에서 받음). 이미 공개된 앱만.
-# 패키지	갈래(game/exam)	이름 ko	한 줄 ko	이름 en	한 줄 en
+# 패키지	갈래(game/kid/exam)	이름 ko	한 줄 ko	이름 en	한 줄 en
 sunnyroll	game	햇살 또르르	꽃길을 깔고 졸린 아르마딜로를 굴리는 퍼즐	Sunny Roll	Lay a flower path, then roll a sleepy armadillo
 elephantthump	game	찐빵 쿵	같은 찐빵을 합쳐 키우고 옆 더미에 쿵 내려치는 퍼즐	Bun Thump	Merge buns, lift a big one and thump the next pile
 wombattopple	game	웜뱃 도미노 탑	탑을 합쳐 높이고 도미노처럼 쓰러뜨리는 퍼즐	Wombat Topple	Merge towers, then send the row tumbling
@@ -18,3 +18,4 @@ caregiver	exam	요양보호사 필기·실기	어르신 상태표를 읽고 푸�
 cookkorean	exam	한식조리기능사 필기	헷갈리는 둘을 두 그릇에 나눠 익히는 모의고사	Korean Cuisine Cook Test	Sort look-alike facts into two bowls (Korean)
 realtor	exam	공인중개사 1차	한 줄 차이로 갈리는 민법 사례를 풀어 보는 모의고사	Real Estate Agent Exam	Civil law case practice (Korean)
 public9	exam	9급 행정법·행정학	문장에서 바뀐 말을 짚어 되돌리는 모의고사	Civil Service Law & Admin Test	Spot the wrong word in law sentences (Korean)
+hangul	kid	한입 한글	자음과 모음을 합쳐 글자를 읽어 보는 하루 10분 놀이	Bite-size Hangul	First Korean letters for ages 4 to 6 (Korean)
