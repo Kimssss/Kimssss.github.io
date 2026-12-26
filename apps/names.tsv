@@ -1,5 +1,41 @@
 # pull.py 가 쓴다 — 손으로 고치지 않음(원본은 각 저장소의 store/listing)
 # 패키지	언어	이름	한 줄
+gallop	ja	乗馬チャンピオン：馬の育成＆レース	会員登録なしの馬の育成ゲーム。母が逃したカップを、娘が取りにいく。競走馬のレースも自分の手で
+gallop	es	Campeón a Caballo: Caballos	Juegos de caballos sin registro: cría un potrillo y gana la copa que perdió mamá
+gallop	zh_TW	騎馬冠軍：養馬騎馬競速遊戲	免註冊的養馬騎馬遊戲。媽媽錯過的獎盃，換女兒親自跑回來
+gallop	zh_CN	骑马冠军：养马骑马竞速游戏	免注册的养马骑马游戏。接生小马，亲自上场，把妈妈错过的奖杯赢回来
+gallop	pt_BR	Campeão a Cavalo: Simulador	Jogo de corrida de cavalos sem cadastro: crie um potrinho e vença pela mãe!
+gallop	he	אלופי הרכיבה על סוסים: משחק	משחק סוסים בלי הרשמה: מגדלים, רוכבים ומביאים את הגביע שחמק מאמא. גם בלי אינטרנט
+gallop	ms	Johan Berkuda: Permainan Kuda	Game kuda tanpa daftar akaun: bela anak kuda, rebut piala ibunya yang terlepas!
+gallop	fil	Kampeon sa Kabayo: Horse Game	Larong kabayo na walang sign-up. Mag-alaga ng bisiro, bawiin ang Cup ni Nanay!
+gallop	id	Juara Berkuda: Game Kuda Balap	Game balap kuda tanpa daftar akun: rawat anak kuda, rebut piala ibunya!
+gallop	hi	घुड़सवारी चैंपियन: घोड़ा गेम	घोड़े वाला गेम, बिना साइन-अप। बछेड़ा पालें, माँ से छूटा कप जीतें। ऑफ़लाइन भी।
+gallop	vi	Vô Địch Cưỡi Ngựa: Game Ngựa	Game đua ngựa offline, không cần đăng ký. Nuôi ngựa, giành lại cúp mẹ để lỡ!
+gallop	th	แชมป์ขี่ม้า: เกมเลี้ยงม้า	เกมขี่ม้าไม่ต้องสมัครสมาชิก เลี้ยงลูกม้าแล้วลงแข่งเอง คว้าถ้วยที่แม่เคยพลาด
+gallop	tr	At Binme Şampiyonu: At Oyunu	At yetiştirme oyunu, üyelik yok! Annesinin kaçırdığı kupayı kızı kazansın.
+gallop	ar	بطل ركوب الخيل: لعبة خيول	لعبة تربية خيول دون تسجيل: مهرة تستعيد كأس أمها الضائعة. وتعمل دون إنترنت
+gallop	bn	ঘোড়সওয়ার চ্যাম্পিয়ন: গেম	ঘোড়ার গেম, সাইন-আপ লাগে না! ছানা পালো, মায়ের হাতছাড়া কাপ জিতুক মেয়ে
+gallop	ta	குதிரை சவாரி சாம்பியன்: கேம்	பதிவு தேவையில்லாத குதிரை ரேஸ் கேம்! அம்மா தவறவிட்ட கோப்பை மகளுக்கு!
+gallop	te	గుర్రపు స్వారీ ఛాంపియన్: గేమ్	సైన్ అప్ లేని గుర్రం గేమ్! గుర్రపిల్లను పెంచి, అమ్మ చేజార్చుకున్న కప్ గెలవండి
+gallop	mr	घोडेस्वारी चॅम्पियन: घोडा गेम	साइन-अप न करता खेळा घोडा शर्यत गेम! शिंगरू वाढवा, आईचा हुकलेला कप जिंका
+gallop	ur	گھڑ سواری چیمپئن: گھوڑا گیم	سائن اپ کے بغیر گھوڑے والی گیم! بچھیرا پالیں اور وہ کپ جیتیں جو ماں سے رہ گیا
+gallop	uk	Кінний чемпіон: гра про коней	Гра про коней без реєстрації: вирости лоша й здобудь кубок, що втратила мама!
+gallop	kk	Шабандоз чемпион: ат ойыны	Тіркелусіз, интернетсіз ат ойыны! Құлын өсіріп, баптап, өзің мініп шап.
+gallop	am	የፈረስ ግልቢያ ሻምፒዮን: ፈረስ ጌም	ያለ ምዝገባ የሚጫወቱት የፈረስ ጌም! ፈረስ ያሳድጉ፣ ከእናት ያመለጠውን ዋንጫ ልጇ ታመጣለች
+gallop	az	At Çapma Çempionu: At Oyunu	Qeydiyyatsız at çapma oyunu: dayça böyüt, ananın əldən verdiyi kuboku qazan.
+gallop	gu	ઘોડેસવારી ચેમ્પિયન: ઘોડા ગેમ	સાઇન-અપ વગરની ઘોડાની ગેમ. વછેરું ઉછેરો, માએ ગુમાવેલો કપ દીકરી લાવે. ઑફલાઇન
+gallop	km	ជើងឯកជិះសេះ: Horse Game	ហ្គេមសេះ មិនបាច់ចុះឈ្មោះ! ចិញ្ចឹមសេះ ជិះប្រណាំង យកពានដែលម៉ែខកខាន មកវិញ
+gallop	kn	ಕುದುರೆ ಸವಾರಿ ಚಾಂಪಿಯನ್: ಗೇಮ್	ಸೈನ್ ಅಪ್ ಬೇಡದ ಕುದುರೆ ಗೇಮ್. ಮರಿ ಸಾಕಿ ಓಡಿ, ಅಮ್ಮನ ಕೈತಪ್ಪಿದ ಕಪ್ ಮಗಳು ಗೆಲ್ಲಲಿ!
+gallop	ky	Чабандес чемпион: ат оюну	Катталуусуз ат чабыш оюну: кулун өстүрүп, өзүңүз чабыңыз. Интернетсиз ойнойт
+gallop	lo	ແຊ້ມຂີ່ມ້າ: ເກມລ້ຽງມ້າ	ເກມມ້າທີ່ບໍ່ຕ້ອງສະໝັກສະມາຊິກ ລ້ຽງມ້າ ຂີ່ແຂ່ງເອງ ເອົາຂັນທີ່ແມ່ພາດມາໃຫ້ໄດ້
+gallop	ml	കുതിരസവാരി ചാമ്പ്യൻ: ഗെയിം	സൈൻ അപ്പ് വേണ്ടാത്ത കുതിര ഗെയിം. വളർത്തി ഓടിച്ച് അമ്മ കൈവിട്ട കപ്പ് നേടൂ!
+gallop	mn	Морь унах аварга: тоглоом	Бүртгэлгүй морь уралдах тоглоом. Унага өсгөж, ээжийнх нь алдсан цомыг аваарай.
+gallop	my	မြင်းစီး ချန်ပီယံ: Horse Game	အကောင့်ဖွင့်စရာမလိုတဲ့ မြင်းဂိမ်း! အမေလက်လွတ်ခဲ့တဲ့ဖလားကို သမီးက ယူလာမယ်
+gallop	ne	घोडसवारी च्याम्पियन: घोडा गेम	साइन अप नचाहिने घोडा गेम। बछेडो हुर्काएर आमाले गुमाएको कप जिताउनुस्।
+gallop	pa	ਘੋੜਸਵਾਰੀ ਚੈਂਪੀਅਨ: ਘੋੜਾ ਗੇਮ	ਬਿਨਾਂ ਸਾਈਨ-ਅੱਪ ਘੋੜੇ ਵਾਲੀ ਗੇਮ। ਵਛੇਰਾ ਪਾਲੋ, ਮਾਂ ਤੋਂ ਖੁੰਝਿਆ ਕੱਪ ਜਿੱਤੋ। ਆਫ਼ਲਾਈਨ ਵੀ।
+gallop	si	අශ්ව පැදීමේ ශූරයා: අශ්ව ගේම්	ලියාපදිංචියක් නැති අශ්ව ගේම් එකක්. පැටියා හදලා, අම්මාට මගහැරුණු කුසලානය දිනන්න.
+gallop	sw	Bingwa wa Farasi: Game ya Mbio	Game ya farasi bila kujisajili! Mlee binti ashinde kombe alilokosa mama yake.
+gallop	zu	Ingqwele Yamahhashi: Igeyimu	Umdlalo wamahhashi ngaphandle kwe-inthanethi. Khulisa, gijima, akukho kubhalisa.
 sunnyroll	ja	ひだまりころりん：花の道パズル	花 パズルを会員登録なしで。ちがう花を並べて、ねぼすけアルマジロをひなたへころりん
 sunnyroll	es	Rodando al Sol: Flores	Rompecabezas de flores sin registro: arma un camino y rueda un armadillo al sol
 sunnyroll	zh_TW	陽光骨碌碌：花路益智遊戲	益智遊戲，免註冊。鋪一條花路，把愛睡覺的犰狳骨碌碌滾進陽光裡
@@ -16,6 +52,16 @@ sunnyroll	ar	دحرجة مشمسة: لغز زهور سداسية	لعبة زهو
 sunnyroll	bn	রোদে গড়াগড়ি: ফুলের গেম	সাইন-আপ ছাড়াই ফুলের গেম: পথ পাতুন, ঘুমকাতুরে আর্মাডিলোকে রোদে গড়ান
 sunnyroll	ta	குடுகுடு வெயில்: பூ கேம்	பூ கேம், பதிவு தேவையில்லை: பூப்பாதையில் ஆர்மடில்லோவைக் குடுகுடு என உருட்டு
 sunnyroll	te	ఎండలో దొర్లాట: పూల పజిల్	సైన్ అప్ లేని Flower Game: పూలబాట పరిచి నిద్రమత్తు ఆర్మడిల్లోను దొర్లించండి
+sunnyroll	mr	उन्हात गोलांटी: फुलांचे पझल	साइन-अप नाही! फुलांची वाट करा, झोपाळू आर्माडिलोची गोलांटी. उन्हात गुण दुप्पट
+sunnyroll	ur	لڑھکتی دھوپ: پھول پزل	پھول پزل بغیر سائن اپ: پھولوں کی راہ بنائیں اور نیند بھرے آرماڈیلو کو لڑھکائیں
+sunnyroll	uk	Котисонце: пазл із квітами	Гра з квітами без реєстрації: прокладіть стежку й котіть броненосця
+sunnyroll	kk	Шуақ Домалақ: гүл пазлы	Тіркелусіз гүл пазлы: әртүрлі гүл қойып, ұйқылы армадиллді домалатыңыз
+sunnyroll	az	Dığır-Dığır Günəş: Çiçək Pazlı	Qeydiyyatsız çiçək oyunu: yolu düz, yuxucul armadillonu günəşə dığırlat
+sunnyroll	ky	Күнөс Тоголок: пазл оюн	Катталуусуз: гүлдөн жол салып, уйкучу броненосецти тоголотуңуз
+sunnyroll	mn	Наран Өнхрөө: цэцгийн пазл	Бүртгэлгүй цэцгийн пазл: зам тавьж, нойрмог армадиллыг наранд өнхрүүл
+sunnyroll	ne	घाममा लडीबुडी: फूल पजल गेम	साइन अप पर्दैन! फूलको बाटो बनाउने, आर्माडिलो गुडाउने। घाममा अङ्क दोब्बर
+sunnyroll	sw	Bingiri Juani: Puzzle ya Maua	Puzzle ya maua bila kujisajili: panda maua, mbingirishe kakakuona juani
+sunnyroll	zu	Gingqi Elangeni: Puzzle Game	Puzzle game yezimbali, akubhaliswa: tshala indlela, ugingqike elangeni!
 elephantthump	ja	あんまんドスン：積み上げマージパズル	マージパズルを会員登録なしで。あんまんを大きく育てて、持ち上げてドスン！　山ごとぺたんこにつぶそう
 elephantthump	es	Panecito Pum: Apila y Fusiona	Fusionar números sin registro: haz crecer un panecito, levántalo y ¡pum!
 elephantthump	zh_TW	豆沙包咚咚：疊疊合成遊戲	合成遊戲，免註冊。把包子養大，舉起來，咚！一整疊一次壓扁
@@ -32,6 +78,16 @@ elephantthump	ar	خبطة خبز: لغز دمج وتكديس	لعبة دمج ا�
 elephantthump	bn	ধপাস বান: নাম্বার পাজল গেম	সাইন-আপ ছাড়াই সংখ্যা মিলানো গেম: বান বড় করুন, তুলে পাশের স্তূপে ধপাস!
 elephantthump	ta	பன் டமால்: நம்பர் கேம்	நம்பர் கேம், பதிவு தேவையில்லை: பன்களைச் சேர்த்து வளர், தூக்கிப் போடு, டமால்!
 elephantthump	te	బన్ను ధబేల్: మెర్జ్ పజిల్	సైన్ అప్ లేని Number Merge Game: బన్నులు కలిపి పెంచి, ఎత్తి దొంతరపై ధబ్!
+elephantthump	mr	धप्पकन बन: नंबर मर्ज गेम	साइन-अप नाही! सारखे बन जोडा, उचला आणि ढिगावर धप्प! ऑफलाइन मर्ज पझल
+elephantthump	ur	دھپا دھپ بن: نمبر مرج پزل	بغیر سائن اپ بن مرج گیم: ایک جیسے بن ملائیں، اٹھائیں اور پورا ڈھیر پچکائیں
+elephantthump	uk	Гуп, пампух! Злиття чисел	Злиття чисел без реєстрації: виростіть пампух, підніміть — і гуп на весь стос!
+elephantthump	kk	Гүрс Тоқаш: біріктіру ойыны	Тіркелусіз сан біріктіру: тоқашты өсіріп, көтеріп, үймені гүрс жаншыңыз
+elephantthump	az	Qoğal Gup: Rəqəm Birləşdir	Qeydiyyatsız rəqəm birləşdirmə oyunu: qoğalı böyüt, qaldır, yana burax: gup!
+elephantthump	ky	Дүңк Токоч: бириктирүү оюну	Катталуусуз: токочторду бириктирип, чоңойтуп, көтөрүп, үймөктү жанчыңыз
+elephantthump	mn	Пад Мантуу: нийлүүлэх пазл	Бүртгэлгүй нийлүүлэх пазл: мантуугаа томруулж, өргөөд, овоолгыг няцал
+elephantthump	ne	थ्याच्च बनरोटी: मर्ज पजल	साइन अप पर्दैन! उस्तै बन जोड्ने, उठाएर थुप्रोमा थ्याच्च! अफलाइन मर्ज पजल
+elephantthump	sw	Andazi la Kishindo: Merge Game	Merge puzzle bila kujisajili: kuza andazi, linyanyue, bonda rundo kwa kishindo
+elephantthump	zu	Shaya Dombolo: Merge Puzzle	Merge puzzle, akubhaliswa: khulisa idombolo, liphakamise, uchoboze inqwaba!
 wombattopple	ja	ウォンバットのドミノ塔：数字マージ	数字のマージパズルを会員登録なしで。塔を高く積んで、おしりでドン！　ドミノのように倒そう
 wombattopple	es	Wombat Tumbatorres: Números	Fusionar números sin registro: apila torres y túmbalas en fila como dominó
 wombattopple	zh_TW	袋熊推推塔：數字合成遊戲	數字合成遊戲，免註冊。把塔疊高，用屁股一撞，像骨牌一樣整排倒下
@@ -48,6 +104,16 @@ wombattopple	ar	دفشة ومبت: دمج أرقام وأبراج	لعبة دم�
 wombattopple	bn	হুড়মুড় ওমব্যাট: নাম্বার গেম	সাইন-আপ ছাড়াই সংখ্যা মিলানো গেম: টাওয়ার গড়ুন, এক ধাক্কায় সব হুড়মুড়!
 wombattopple	ta	வாம்பட் தடால்: நம்பர் கேம்	நம்பர் கேம், பதிவு தேவையில்லை: கோபுரம் அடுக்கி, இடித்துச் சாய்த்திடு, தடால்!
 wombattopple	te	వాంబాట్ ఢమాల్: నంబర్ పజిల్	సైన్ అప్ లేని Number Merge Game: టవర్లు కలిపి పేర్చి, ఒక్క తోపుతో ఢమాల్!
+wombattopple	mr	वॉम्बॅट धडाधड: नंबर मर्ज पझल	साइन-अप नाही! आकडे जोडून मनोरे रचा, वॉम्बॅटची धडक द्या, डोमिनोसारखे पाडा
+wombattopple	ur	وومبیٹ دھڑام: ٹاور پزل	ٹاور پزل بغیر سائن اپ: تین ملا کر اونچا کریں، وومبیٹ کی ٹکر سے پوری قطار گرائیں
+wombattopple	uk	Вомбат Вернивежа: злиття чисел	З’єднуйте числа без реєстрації: ставте вежі й валіть їх рядком, мов доміно
+wombattopple	kk	Вомбат Тоқпақ: мұнара құлату	Тіркелусіз сан біріктіру: мұнараны биіктетіп, вомбатпен итеріп құлатыңыз
+wombattopple	az	Qülləyıxan Vombat: Rəqəm Oyunu	Qeydiyyatsız rəqəm oyunu: birləşdir, qüllə qur, vombatla itələ, yıxılsın
+wombattopple	ky	Вомбат Түрткүч: пазл оюн	Катталуусуз: сандарды бириктирип, вомбат менен түртүп, мунара кулатыңыз
+wombattopple	mn	Вомбат Түлхээ: цамхаг пазл	Бүртгэлгүй тоо нийлүүлэх пазл: цамхаг босгож, түлхээд, дараалан унага
+wombattopple	ne	वम्ब्याट गर्ल्याम्म: मर्ज गेम	साइन अप पर्दैन! नम्बर जोडेर टावर बनाउने, घचेटेर डोमिनो जस्तै ढाल्ने
+wombattopple	sw	Wombati Kikumbo: Merge Puzzle	Merge puzzle bila kujisajili: jenga minara, piga kikumbo, yote ianguke!
+wombattopple	zu	Wombathi Bhidli: Merge Puzzle	Merge puzzle, akubhaliswa: yakha amathawa, phusha elilodwa, kuwe wonke!
 tiltpond	ja	ゆらゆら池：いかだのバランスブロックパズル	ブロックパズルを会員登録なしで。いかだを傾けて列を消すほど、しぶき得点がアップ。カエルとアヒルの池でひと息
 tiltpond	es	Estanque Vaivén: Bloques	Rompecabezas de bloques sin registro: ladea la balsa, borra líneas y salpica
 tiltpond	zh_TW	搖搖池塘：木筏平衡方塊消除	方塊消除，免註冊。木筏越歪，水花得分越高。和青蛙、小鴨子一起在池塘上保持平衡
@@ -64,6 +130,16 @@ tiltpond	ar	بحيرة تتمايل: لعبة مكعبات	لعبة مكعبات
 tiltpond	bn	টলমল পুকুর: ব্লক পাজল গেম	সাইন-আপ ছাড়াই ব্লক পাজল: ভেলা কাত করুন, সারি মুছুন, পানি ছিটিয়ে স্কোর বাড়ান
 tiltpond	ta	சாஞ்சாடு குளம்: பிளாக் கேம்	பிளாக் கேம், பதிவு தேவையில்லை: சாயும் தெப்பத்தில் வரிசையை அழித்துத் தெறி!
 tiltpond	te	తైతక్క తెప్ప: బ్లాక్ పజిల్	సైన్ అప్ లేని బ్లాక్ పజిల్: ఒరిగే తెప్పపై వరుసలు తీసి తుంపర కొట్టండి
+tiltpond	mr	डुलतं तळं: ब्लॉक पझल गेम	साइन-अप नाही! तराफा कलवा, ओळी साफ करा, फवारा उडवा. तळ्यावरचे ब्लॉक पझल
+tiltpond	ur	ڈگمگ تالاب: بلاک پزل	بلاک پزل بغیر سائن اپ: جھکتے بیڑے پر لائنیں صاف کریں اور بڑا چھپاکا ماریں
+tiltpond	uk	Хитка заводь: пазл із блоками	Головоломка з блоками без реєстрації: хиліть пліт і здіймайте сплески
+tiltpond	kk	Теңселме Тоған: блок пазл	Тіркелусіз блок пазл: салды қисайтып, қатар өшіріп, суды шашыратыңыз
+tiltpond	az	Yırğalı Gölməçə: Blok Oyunu	Qeydiyyatsız blok pazlı: əyilən salı tarazla, sıraları sil, suyu sıçrat
+tiltpond	ky	Чайпалма Көлмө: блок пазл	Катталуусуз: салды кыйшайтып, катар өчүрүп, сууну чачыратыңыз
+tiltpond	mn	Ганхаа Цөөрөм: блок пазл	Бүртгэлгүй блок пазл: салаа хазайлгаж, мөр арилгаад, ус шүршүүл
+tiltpond	ne	ढलपल पोखरी: ब्लक पजल गेम	साइन अप पर्दैन! बेडा ढल्काउने, लाइन सफा गर्ने, छ्याप्प पार्ने ब्लक पजल
+tiltpond	sw	Bwawa Yumbayumba: Block Puzzle	Block puzzle bila kujisajili: inamisha chelezo, futa mistari, piga chubwi!
+tiltpond	zu	Ntengantenga: Block Puzzle	I-block puzzle, akubhaliswa: tshekisa isihlenga, susa imigqa, wenze igxumbu!
 game	ja	ひので動物園：社長兼飼育員の経営シミュレーション	3D動物園ゲーム、会員登録なし。受け継いだ小さな動物園で動物をお世話し、職員を雇って大きくしていく
 game	es	Zoo Amanecer: simulador de zoo	Juego de zoológico en 3D sin registro: hereda un zoo, cuida animales y contrata
 game	zh_TW	旭日動物園：老闆兼保育員模擬經營	3D動物園模擬遊戲，免註冊：接手一座小動物園，親手照顧動物、僱用員工，一步步成為動物園大亨
