@@ -1,6 +1,6 @@
 # 모음 페이지 앱 목록 — 새 앱이 공개되면 한 줄 더하고 `python3 apps/make.py` (아이콘은 스토어에서 받음). 이미 공개된 앱만.
 # 패키지	갈래(game/kid/exam)	이름 ko	한 줄 ko	이름 en	한 줄 en
-gallop	game	승마 챔피언	엄마가 놓친 컵을 딸이 가져오는 말 키우기 경주 게임	Horse Riding Champion	Raise a foal and win the cup her mom missed
+gallop	game	경마 챔피언	엄마가 놓친 컵을 딸이 가져오는 경마·말 키우기 게임	Horse Riding Champion	Raise a foal and win the cup her mom missed
 sunnyroll	game	햇살 또르르	꽃길을 깔고 졸린 아르마딜로를 굴리는 퍼즐	Sunny Roll	Lay a flower path, then roll a sleepy armadillo
 elephantthump	game	찐빵 쿵	같은 찐빵을 합쳐 키우고 옆 더미에 쿵 내려치는 퍼즐	Bun Thump	Merge buns, lift a big one and thump the next pile
 wombattopple	game	웜뱃 도미노 탑	탑을 합쳐 높이고 도미노처럼 쓰러뜨리는 퍼즐	Wombat Topple	Merge towers, then send the row tumbling
