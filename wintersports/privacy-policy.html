@@ -25,22 +25,22 @@
 <nav><a href="#ko">한국어</a><a href="#en">English</a></nav>
 <section id="ko">
 <h2>한국어</h2>
-<p><strong>시행일: 2026-12-26</strong></p>
+<p><strong>시행일: 2026-12-27</strong></p>
 <p>겨울 스포츠 챔피언(이하 "게임")의 개발자(이하 "개발자")는 「개인정보 보호법」 등 관련 법령을 지키며, 이 방침으로 게임이 어떤 정보를 어떻게 다루는지 알려 드립니다.</p>
 <h3>A. 한눈에 보기</h3>
 <ul>
 <li>게임에는 로그인·회원 가입·계정이 없고, 개발자가 운영하는 서버도 없습니다. 이름·이메일·전화번호·연락처·사진·정밀 위치를 묻거나 읽지 않습니다.</li>
-<li>게임 진행과 설정은 이용자의 기기 안에만 저장됩니다(B-1). 개발자 서버나 다른 곳으로 보내는 것은 없습니다.</li>
+<li>게임 진행과 설정은 이용자의 기기 안에만 저장됩니다(B-1). 저장 파일은 어디로도 보내지 않습니다. 등수처럼 숫자 몇 개만 사용 통계로 보냅니다(B-2).</li>
 <li>게임에 들어 있는 다음 도구가 인터넷으로 정보를 받습니다: <strong>광고(Google AdMob)</strong>, <strong>사용 통계(Google Firebase Analytics)</strong>, <strong>오류 보고(Google Firebase Crashlytics)</strong>. 아래에 무엇을, 왜, 얼마 동안 다루는지 적었습니다.</li>
 <li>게임에는 앱 내 구매가 없습니다.</li>
 </ul>
 <h3>B. 처리하는 정보·목적·보유 기간</h3>
 <h4>B-1. 기기 안에만 저장되는 정보 (개발자에게 전송되지 않음)</h4>
 <ul>
-<li>게임 진행: 고른 나라, 선수의 성별, 고른 종목, 하던 대회(다시 켜면 이어 하기 위함), 딴 메달의 수, 치른 대회 수, 처음 안내를 본 기록. 선수의 이름은 게임이 지어 주며, 이용자의 이름을 입력하는 칸은 없습니다</li>
+<li>게임 진행: 고른 나라, 선수의 성별, 고른 종목, 하던 대회(다시 켜면 이어 하기 위함), 딴 메달의 수와 종목마다 가장 좋은 메달, 종목마다의 내 최고 기록, 치른 대회 수, 처음 안내를 본 기록. 선수의 이름은 게임이 지어 주며, 이용자의 이름을 입력하는 칸은 없습니다</li>
 <li>설정: 소리, 음악, 떨림, 통계 보내기 스위치의 상태, 언어, 왼손잡이 단추, 한 손가락으로 하기, 움직임 줄이기, 화질(이 폰에 맞는 단계를 찾은 결과 포함)</li>
-<li>앱의 살림: 마지막으로 저장한 때, 지난번에 앱이 끝난 때, 이미 본 장면의 기록(같은 장면을 짧게 보여 주기 위함)</li>
-<li>저장 방식: 대회가 바뀔 때, 30초마다, 앱이 내려갈 때 자동으로 저장합니다. 임시 파일에 먼저 쓴 뒤 바꿔 끼우고, 직전 저장본 한 벌을 기기 안에 백업으로 둡니다. 읽지 못한 저장 파일은 지우지 않고 따로 남겨 둡니다</li>
+<li>앱의 살림: 마지막으로 저장한 때, 지난번에 앱이 끝난 때, 켠 횟수, 끝낸 대회 수, 평가 창과 업데이트 알림을 마지막으로 보여 준 때, 보상으로 배너가 쉬는 끝 시각, 이미 본 장면의 기록(같은 장면을 짧게 보여 주기 위함)</li>
+<li>저장 방식: 대회가 바뀔 때, 30초마다, 앱이 내려갈 때 자동으로 저장하며, 설정의 "지금 저장"으로 직접 저장할 수도 있습니다. 임시 파일에 먼저 쓴 뒤 바꿔 끼우고, 직전 저장본 한 벌을 기기 안에 백업으로 둡니다. 읽지 못한 저장 파일은 지우지 않고 따로 남겨 둡니다</li>
 <li>게임에는 사진첩에 저장하기, 공유하기, 클립보드 읽기 기능이 없습니다</li>
 <li>모두 앱 전용 저장 공간(user://)에 있으며, 보유 기간은 앱을 삭제할 때까지입니다. 앱을 삭제하면 함께 지워지며, 기기 백업(클라우드 백업)에 넣지 않습니다.</li>
 </ul>
@@ -63,13 +63,13 @@
 </tr>
 <tr>
 <td>사용 통계 — Google Firebase Analytics</td>
-<td>앱 인스턴스 ID(앱 설치마다 붙는 무작위 번호 — 광고 ID 아님), 도구가 스스로 세는 앱 첫 실행·실행·세션, 기기 정보(기종·OS 버전·언어), 앱 버전, 대략적 위치(국가·도시 수준 — 접속 주소로 Google 이 헤아림). <strong>게임이 따로 만들어 보내는 이벤트는 없습니다</strong> — 고른 나라·종목·기록은 보내지 않습니다</td>
+<td>앱 인스턴스 ID(앱 설치마다 붙는 무작위 번호 — 광고 ID 아님), 도구가 스스로 세는 앱 첫 실행·실행·세션, 기기 정보(기종·OS 버전·언어), 앱 버전, 대략적 위치(국가·도시 수준 — 접속 주소로 Google 이 헤아림). 게임 언어. 게임이 보내는 이벤트 셋(대회 시작·대회 끝·새 버전 알림을 누름 — <strong>숫자만</strong>: 종목 번호·대회 크기·등수·새 버전을 다 받았는지). 고른 나라·이름·기록 시간은 보내지 않습니다</td>
 <td>얼마나 쓰이는지 확인하고 게임을 개선</td>
 <td>이벤트 단위 데이터 <strong>2개월</strong> 뒤 자동 삭제(개인을 알아볼 수 없는 합계 통계는 남을 수 있음)</td>
 </tr>
 <tr>
 <td>오류 보고 — Google Firebase Crashlytics</td>
-<td>앱이 꺼졌을 때의 오류 내용(크래시 스택 추적), 기기 정보(기종·OS 버전·그때의 메모리 상태), 앱 버전, Crashlytics 설치 식별자</td>
+<td>오류 내용(크래시 스택 추적·게임 오류 문구 — 기기 안 저장 폴더의 경로는 가려서 보냄), 꺼지기 앞에 서 있던 게임 화면의 이름, 그때의 메모리 상태와 화면 크기·앱이 내려가고 올라온 기록, 지난번에 앱이 끝난 까닭(메모리 부족 등 — 폰이 적어 둔 것), 게임 언어, 기기 정보(기종·OS 버전), 앱 버전, Crashlytics 설치 식별자</td>
 <td>앱 꺼짐·오류 원인 찾기와 고치기</td>
 <td><strong>90일</strong> 뒤 자동 삭제</td>
 </tr>
@@ -78,10 +78,11 @@
 <ul>
 <li>게임이 보내는 통계·오류 보고에는 이름·연락처·저장 파일 내용·입력한 글이 들어가지 않습니다.</li>
 <li>사용 통계의 광고 신호 셋(광고 저장·광고용 사용자 데이터·맞춤 광고)은 처음 값이 모두 <strong>거부</strong>입니다. 게임은 이 값을 켜지 않으며, 동의가 필요한 지역에서는 Google 동의 창의 답을 따릅니다.</li>
+<li>Google Play 의 새 버전 확인과 평가 창: 새 버전이 있는지와 평가 창은 기기의 Google Play 가 처리하며 Google 의 방침을 따릅니다. 개발자는 누가 평가 창을 보았는지 알 수 없습니다.</li>
 </ul>
 <h3>C. 광고 (Google AdMob)</h3>
 <ul>
-<li>게임에는 Google 의 광고 도구가 들어 있습니다. <strong>광고가 나오는 판에서는 아래 두 가지만</strong> 쓰며, 광고가 아직 나오지 않는 판도 있습니다.</li>
+<li>게임에는 Google 의 광고 도구가 들어 있습니다. <strong>아래 두 가지만</strong> 쓰며, 0.1.1 앞의 판에는 광고가 나오지 않습니다.</li>
 <li><strong>보상형 광고</strong>: 이용자가 광고 단추를 눌러야만 나오고, 끝까지 보면 단추에 적힌 게임 안 보상을 받습니다.</li>
 <li><strong>배너 광고</strong>: 경기 중이 아닌 화면에만 나옵니다.</li>
 <li><strong>전면 광고</strong>(저절로 화면을 덮는 광고)는 없습니다. 다른 광고 형식을 더하게 되면 이 방침에 먼저 적습니다.</li>
@@ -94,7 +95,7 @@
 <h3>C-2. 사용 통계·오류 보고 (Google Firebase) — 동의와 끄는 법</h3>
 <ul>
 <li><strong>기본값</strong>: 게임은 Google 동의 모드를 씁니다. 처음 값은 사용 통계 저장(analytics_storage)만 "허용"이고 광고 신호 셋은 모두 "거부"입니다.</li>
-<li><strong>끄는 법</strong>: 사용 통계와 오류 보고를 원하지 않으면 인터넷을 끄고 하거나 앱을 삭제해 주세요. 게임은 인터넷 없이도 똑같이 할 수 있습니다. 삭제하면 기기의 앱 인스턴스 ID 도 지워지고, 다시 설치하면 새 번호가 붙습니다.</li>
+<li><strong>끄는 법</strong>: 설정 → "개인정보 처리방침" 화면의 <strong>"오류와 통계 보내기"</strong>를 끄면 사용 통계와 오류 보고를 더 모으지 않습니다(2026년 12월 26일 뒤에 나온 판부터). 그 앞의 판이라면 인터넷을 끄고 하거나 앱을 삭제해 주세요. 게임은 인터넷 없이도 똑같이 할 수 있습니다. 삭제하면 기기의 앱 인스턴스 ID 도 지워지고, 다시 설치하면 새 번호가 붙습니다.</li>
 <li>게임은 유럽경제지역(EEA)·영국에 배포하지 않습니다.</li>
 <li>오류 보고(Crashlytics)는 앱이 꺼지거나 오류가 난 까닭을 찾는 데만 쓰며 90일 뒤 지워집니다. 이미 보낸 기록의 삭제는 E절의 방법으로 요청하실 수 있습니다.</li>
 </ul>
@@ -194,22 +195,22 @@
 </section>
 <section id="en">
 <h2>English</h2>
-<p><strong>Effective date: 2026-12-26</strong></p>
+<p><strong>Effective date: 2026-12-27</strong></p>
 <p>The developer of Winter Sports Champion (the "Game") explains in this policy what information the Game handles and how.</p>
 <h3>A. Summary</h3>
 <ul>
 <li>The Game has no sign-in, sign-up or account, and no developer-run servers. It does not ask for or read your name, email, phone number, contacts, photos or precise location.</li>
-<li>Your game progress and settings are stored only on your device (B-1). Nothing is sent to developer servers or anywhere else.</li>
+<li>Your game progress and settings are stored only on your device (B-1). The save files are not sent anywhere; only a few numbers, such as your place, are sent as usage statistics (B-2).</li>
 <li>These tools built into the Game receive information over the internet: <strong>ads (Google AdMob)</strong>, <strong>usage statistics (Google Firebase Analytics)</strong> and <strong>crash reports (Google Firebase Crashlytics)</strong>. What is handled, why and for how long is described below.</li>
 <li>The Game has no in-app purchases.</li>
 </ul>
 <h3>B. Information, purposes and retention</h3>
 <h4>B-1. Stored only on your device (never sent to the developer)</h4>
 <ul>
-<li>Game progress: the country you picked, your athlete's sex, the event you picked, the meet in progress (so you can continue it after reopening the Game), number of medals won, number of meets played, and whether you have seen the tips. Athlete names are made up by the Game; there is no field for your own name</li>
+<li>Game progress: the country you picked, your athlete's sex, the event you picked, the meet in progress (so you can continue it after reopening the Game), number of medals won and your best medal in each event, your best time in each event, number of meets played, and whether you have seen the tips. Athlete names are made up by the Game; there is no field for your own name</li>
 <li>Settings: sound, music, vibration, the state of the statistics switch, language, left-handed buttons, one-finger play, reduced motion, picture quality (including the level found to suit this phone)</li>
-<li>Housekeeping: time of the last save, when the app last ended, and which scenes you have already seen (so repeats can be shorter)</li>
-<li>How saving works: the Game saves automatically when the meet changes, every 30 seconds and when the app goes to the background. Each save is written to a temporary file first and then swapped in, and the previous save is kept on the device as a backup copy. A save file that cannot be read is set aside, not deleted</li>
+<li>Housekeeping: time of the last save, when the app last ended, number of launches, number of meets finished, when the rating window and the update notice were last shown, when the banner break you earned ends, and which scenes you have already seen (so repeats can be shorter)</li>
+<li>How saving works: the Game saves automatically when the meet changes, every 30 seconds and when the app goes to the background, and you can also use "Save Now" in Settings. Each save is written to a temporary file first and then swapped in, and the previous save is kept on the device as a backup copy. A save file that cannot be read is set aside, not deleted</li>
 <li>The Game has no feature that saves to your photo library, shares content or reads the clipboard</li>
 <li>All of this lives in the app's private storage and is kept until you uninstall the app. Uninstalling deletes it; it is excluded from device (cloud) backups.</li>
 </ul>
@@ -232,13 +233,13 @@
 </tr>
 <tr>
 <td>Usage statistics — Google Firebase Analytics</td>
-<td>App-instance ID (a random number per install — not the advertising ID), first open, app opens and sessions counted by the tool itself, device info (model, OS version, language), app version, and approximate location (country/city level, estimated by Google from the connection). <strong>The Game sends no events of its own</strong> — the country, event and results are not sent</td>
+<td>App-instance ID (a random number per install — not the advertising ID), first open, app opens and sessions counted by the tool itself, device info (model, OS version, language), app version, and approximate location (country/city level, estimated by Google from the connection), and game language. Three events are sent by the Game (meet started, meet finished, new-version notice tapped — <strong>numbers only</strong>: event number, meet size, placing, whether the new version had finished downloading). The country you picked, names and race times are not sent</td>
 <td>Seeing how much the Game is used and improving it</td>
 <td>Event-level data deleted automatically after <strong>2 months</strong> (aggregated statistics that cannot identify anyone may remain)</td>
 </tr>
 <tr>
 <td>Crash reports — Google Firebase Crashlytics</td>
-<td>Error details when the app crashes (crash stack trace), device info (model, OS version, memory state at the time), app version, Crashlytics installation ID</td>
+<td>Error details (crash stack trace, in-game error text — the path of the on-device save folder is masked), the name of the game screen you were in, memory state and screen size at the time, when the app went to the background and came back, why the app last ended (such as low memory — as recorded by the phone), game language, device info (model, OS version), app version, Crashlytics installation ID</td>
 <td>Finding and fixing crashes and errors</td>
 <td>Deleted automatically after <strong>90 days</strong></td>
 </tr>
@@ -247,10 +248,11 @@
 <ul>
 <li>Statistics and crash reports sent by the Game contain no names, contact details, save-file contents or typed text.</li>
 <li>The three ad signals of usage statistics (ad storage, ad user data, ad personalization) all start as <strong>denied</strong>, and the Game does not turn them on. In regions that require consent they follow your answer in Google's consent form.</li>
+<li>Google Play update check and rating window: these are handled by Google Play on your device under Google's policy. The developer cannot tell who was shown the rating window.</li>
 </ul>
 <h3>C. Ads (Google AdMob)</h3>
 <ul>
-<li>The Game includes Google's ad tool. <strong>In versions that show ads, only the two formats below</strong> are used; some versions may not show ads yet.</li>
+<li>The Game includes Google's ad tool. <strong>Only the two formats below</strong> are used; versions before 0.1.1 show no ads.</li>
 <li><strong>Rewarded ads</strong>: shown only when you tap an ad button. Watching to the end gives the in-game reward shown on that button.</li>
 <li><strong>Banner ads</strong>: shown only on screens outside of a race.</li>
 <li><strong>Interstitial ads</strong> (ads that cover the screen on their own) are not used. If other ad formats are added, they will be described in this policy first.</li>
@@ -264,7 +266,7 @@
 <h3>C-2. Usage statistics and crash reports (Google Firebase) — consent and how to turn them off</h3>
 <ul>
 <li><strong>Default</strong>: the Game uses Google Consent Mode. At start only usage-statistics storage (analytics_storage) is "granted"; the three ad signals are all "denied".</li>
-<li><strong>How to turn it off</strong>: If you do not want usage statistics or crash reports, play offline or uninstall the app. The Game plays the same without a connection. Uninstalling also deletes the app-instance ID on the device; a reinstall gets a new one.</li>
+<li><strong>How to turn it off</strong>: Turn off <strong>"Send errors and stats"</strong> under Settings → "Privacy Policy" and the Game stops collecting usage statistics and crash reports (in versions released after December 26, 2026). In earlier versions, play offline or uninstall the app. The Game plays the same without a connection. Uninstalling also deletes the app-instance ID on the device; a reinstall gets a new one.</li>
 <li>The Game is not distributed in the European Economic Area or the United Kingdom.</li>
 <li>Crash reports (Crashlytics) are used only to find why the app crashed or failed and are deleted after 90 days. Legal basis where applicable: legitimate interest in app stability and in improving the Game. To have data already sent deleted, see E.</li>
 </ul>
