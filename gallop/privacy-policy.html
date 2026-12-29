@@ -42,7 +42,7 @@
 <li>붙여넣기: "코드 붙여넣기"를 누를 때만 클립보드의 글을 읽어 말 코드를 찾습니다. 그 밖의 글은 저장하지도 보내지도 않습니다</li>
 <li>설정: 화면 언어, 소리·진동 켜기, 왼손 단추, 화면 방향</li>
 <li>저장 방식: 진행이 바뀔 때·일정 주기마다·앱이 내려갈 때 자동으로 저장하며, 메뉴의 "지금 저장"으로 직접 저장할 수도 있습니다. 저장할 때는 임시 파일에 먼저 쓴 뒤 바꿔 끼우고, 직전 저장본 한 벌(.bak)을 기기 안에 백업으로 둡니다.</li>
-<li>광고 기록: 처음 설치한 시각, 실행 횟수, 보상형 광고를 본 횟수와 시각, 그날 마친 경주 수와 하루 한 번의 광고를 본 날 등 — 하루에 볼 수 있는 수를 세는 데만 쓰입니다</li>
+<li>광고 기록: 처음 설치한 시각, 실행 횟수, 보상형 광고를 본 횟수와 시각 등 — 하루에 볼 수 있는 수를 세는 데만 쓰입니다</li>
 <li>모두 앱 전용 저장 공간(user://)에 있으며, 보유 기간은 앱을 삭제할 때까지입니다. 앱을 삭제하면 함께 지워지며, 기기 백업(클라우드 백업)에 넣지 않습니다.</li>
 </ul>
 <h4>B-2. 게임 안 도구(광고·사용 통계·오류 보고)가 수집하는 정보</h4>
@@ -64,7 +64,7 @@
 </tr>
 <tr>
 <td>사용 통계 — Google Firebase Analytics</td>
-<td>앱 인스턴스 ID(앱 설치마다 붙는 무작위 번호 — 광고 ID 아님), 게임이 보내는 이벤트(말 만들기를 마친 때와 고른 달리는 버릇의 번호·경주에 나감과 들어온 등수·하던 경주를 이음·훈련한 능력의 번호와 남은 훈련·망아지가 태어난 때와 새 털색 수·은퇴한 말 수·친구 목장 수·새로 열린 경주의 번호·꿈의 경주를 마친 때와 그 단계·메달의 번호·계주(이어달리기)를 마친 때와 대회의 번호·등수·받은 금화·빌린 말 수·가게에서 산 것의 갈래와 값·별 쓰기와 채우기·광고 단추가 보인 때와 광고 보상·하루 한 번 나오는 광고의 단계 번호(안내가 뜸, 광고가 뜸, 닫힘, 준비 안 됨)·화면 방향을 바꾼 때·보상까지 못 간 까닭의 번호·배너 광고가 있는 화면의 번호와 머문 초·하루 한 번 경주 화면의 빠르기(초당 그림 수를 5 단위로 뭉친 값, 기기 등급과 그림 단계의 번호)·켤 때 한 번 지난번에 앱이 끝난 까닭의 번호와 그때 쓰던 메모리 크기 등 숫자 이벤트. 매개변수는 <strong>숫자뿐</strong>), 기기 등급·게임 언어, 앱 실행·세션·화면 방향, 기기 정보(기종·OS 버전·언어), 대략적 위치(국가·도시 수준)</td>
+<td>앱 인스턴스 ID(앱 설치마다 붙는 무작위 번호 — 광고 ID 아님), 게임이 보내는 이벤트(말 만들기를 마친 때와 고른 달리는 버릇의 번호·경주에 나감과 들어온 등수·그 경주를 자동 모드로 달린 몫·하던 경주를 이음·훈련한 능력의 번호와 남은 훈련·망아지가 태어난 때와 새 털색 수·은퇴한 말 수·친구 목장 수·새로 열린 경주의 번호·꿈의 경주를 마친 때와 그 단계·메달의 번호·계주(이어달리기)를 마친 때와 대회의 번호·등수·받은 금화·빌린 말 수·가게에서 산 것의 갈래와 값·별 쓰기와 채우기·광고 단추가 보인 때와 광고 보상·화면 방향을 바꾼 때·보상까지 못 간 까닭의 번호·배너 광고가 있는 화면의 번호와 머문 초·하루 한 번 경주 화면의 빠르기(초당 그림 수를 5 단위로 뭉친 값, 기기 등급과 그림 단계의 번호)·켤 때 한 번 지난번에 앱이 끝난 까닭의 번호와 그때 쓰던 메모리 크기 등 숫자 이벤트. 매개변수는 <strong>숫자뿐</strong>), 기기 등급·게임 언어, 앱 실행·세션·화면 방향, 기기 정보(기종·OS 버전·언어), 대략적 위치(국가·도시 수준)</td>
 <td>게임 개선(어디서 그만두는지·어떤 경주가 너무 어려운지·어떤 기기에서 무거운지), 광고 횟수가 지나치지 않은지 확인</td>
 <td>이벤트 단위 데이터 <strong>2개월</strong> 뒤 자동 삭제(개인을 알아볼 수 없는 합계 통계는 남을 수 있음)</td>
 </tr>
@@ -84,7 +84,7 @@
 <ul>
 <li><strong>보상형 광고</strong>: 이용자가 "광고 보고 …" 버튼을 눌러야만 나옵니다. 끝까지 보면 그 버튼에 적힌 보상을 받습니다.</li>
 <li><strong>배너 광고</strong>: 마구간과 그 창의 화면 맨 아래 한 줄에만 나옵니다. 말을 만드는 화면과 경주하는 화면에는 나오지 않습니다.</li>
-<li><strong>전면 광고</strong>(화면을 덮는 광고)는 하루에 한 번까지 나옵니다. 그날 경주를 다섯 번 마친 뒤 결과 화면에서 나갈 때, 광고가 나온다고 먼저 알리고 보여 줍니다. 경주하는 동안, 경주가 시작되기 앞, 게임을 켤 때는 나오지 않습니다.</li>
+<li><strong>전면 광고</strong>(화면을 덮는 광고)는 없습니다. 누르지 않았는데 저절로 화면을 덮는 광고는 나오지 않습니다.</li>
 <li>보상형 광고로 받는 것은 셋입니다: 3등 안에 든 경주 뒤 금화 더 받기 · 별 채우기 · 태어난 망아지의 동생 만나기(등급은 같고, 털색의 확률은 광고 앞에 보입니다). 다른 광고 형식을 더하게 되면 이 방침에 먼저 적습니다.</li>
 <li>광고를 보지 않아도 게임을 끝까지 할 수 있습니다. 광고를 건너뛰거나 중간에 닫아도 잃는 것은 없습니다. 광고를 불러오지 못하면 기다리지 않고 그대로 이어집니다.</li>
 <li>광고 요청은 모든 연령에 맞는 광고(최대 광고 콘텐츠 등급 G)로 제한하며, 아동 대상 서비스로 광고를 요청하지 않습니다.</li>
@@ -213,7 +213,7 @@
 <li>Pasting: the Game reads the text on your clipboard only when you press "Paste code", to look for a horse code in it. Any other text is neither kept nor sent</li>
 <li>Settings: display language, sound and vibration on/off, left-handed button, screen direction</li>
 <li>How saving works: the Game saves automatically when progress changes, at regular intervals and when the app goes to the background, and you can also save manually with "Save now" in the menu. Each save is written to a temporary file first and then swapped in, and the previous save is kept on the device as a backup copy (.bak).</li>
-<li>Ad record: first install time, number of launches, how many rewarded ads were watched and when, how many races were finished that day and the day the once-a-day ad was last shown, and the like — used only to count the daily limit</li>
+<li>Ad record: first install time, number of launches, how many rewarded ads were watched and when, and the like — used only to count the daily limit</li>
 <li>All of this lives in the app's private storage (user://) and is kept until you uninstall the app. Uninstalling deletes it; it is excluded from device (cloud) backups.</li>
 </ul>
 <h4>B-2. Collected by tools in the Game (ads, usage statistics, crash reports)</h4>
@@ -235,7 +235,7 @@
 </tr>
 <tr>
 <td>Usage statistics — Google Firebase Analytics</td>
-<td>App-instance ID (a random number per install — not the advertising ID), events sent by the Game (numeric events such as finishing horse creation and the number of the running style chosen, entering a race and the finishing place, resuming a race, which ability was trained and lessons left, a foal being born and how many new coats it added, number of retired horses, number of friend farms, which race opened next, finishing a dream race with its step and medal number, the type and price of things bought in the shop, stars used and refilled, when an ad button is shown and ad rewards, a step number for the once-a-day ad (notice shown, ad shown, closed, not ready), a number for why a reward was not reached, when the screen direction is changed, the number of the screen with a banner ad and how many seconds it was open, once a day how smoothly races ran (frames per second rounded to steps of 5, with device tier and picture step numbers), and once at start the reason number for why the app last ended and how much memory it was using. Parameters are <strong>numbers only</strong>), device tier and game language, app opens, sessions and screen orientation, device info (model, OS version, language), approximate location (country/city level)</td>
+<td>App-instance ID (a random number per install — not the advertising ID), events sent by the Game (numeric events such as finishing horse creation and the number of the running style chosen, entering a race and the finishing place, resuming a race, which ability was trained and lessons left, a foal being born and how many new coats it added, number of retired horses, number of friend farms, which race opened next, finishing a dream race with its step and medal number, the type and price of things bought in the shop, stars used and refilled, when an ad button is shown and ad rewards, a number for why a reward was not reached, when the screen direction is changed, the number of the screen with a banner ad and how many seconds it was open, once a day how smoothly races ran (frames per second rounded to steps of 5, with device tier and picture step numbers), and once at start the reason number for why the app last ended and how much memory it was using. Parameters are <strong>numbers only</strong>), device tier and game language, app opens, sessions and screen orientation, device info (model, OS version, language), approximate location (country/city level)</td>
 <td>Improving the Game (where players stop, which races are too hard, which devices struggle), checking that ads are not too frequent</td>
 <td>Event-level data deleted automatically after <strong>2 months</strong> (aggregated statistics that cannot identify anyone may remain)</td>
 </tr>
@@ -255,7 +255,7 @@
 <ul>
 <li><strong>Rewarded ads</strong>: shown only when you tap a "Watch ad …" button. Watching to the end gives the reward shown on that button.</li>
 <li><strong>Banner ads</strong>: shown only on one line at the very bottom of the stable and its windows. Never while creating a horse or during a race.</li>
-<li><strong>Interstitial ads</strong> (full-screen ads) appear at most once a day: after you finish five races that day, when you leave the result screen. The Game tells you an ad is coming before it shows one. They never appear during a race, before a race starts, or when the Game opens.</li>
+<li><strong>Interstitial ads</strong> (full-screen ads) are not used. No ad ever covers the screen unless you tapped for it.</li>
 <li>Rewarded ads give one of three things: extra gold after a race you finish in the top three, a star refill, or a sibling for a newborn foal (same grade; the coat odds are shown before the ad). If other ad formats are added, they will be described in this policy first.</li>
 <li>The whole Game can be played to the end without watching any ad. Skipping or closing an ad early never takes anything away. If an ad fails to load, the Game simply continues without waiting.</li>
 <li>Ad requests are limited to content suitable for all ages (maximum ad content rating G), and the Game does not request ads as a child-directed service.</li>
