@@ -25,7 +25,7 @@
 <nav><a href="#ko">한국어</a><a href="#en">English</a></nav>
 <section id="ko">
 <h2>한국어</h2>
-<p><strong>시행일: 2026-12-26</strong></p>
+<p><strong>시행일: 2026-12-30</strong></p>
 <p>여름 스포츠 챔피언(이하 "게임")의 개발자(이하 "개발자")는 「개인정보 보호법」 등 관련 법령을 지키며, 이 방침으로 게임이 어떤 정보를 어떻게 다루는지 알려 드립니다.</p>
 <h3>A. 한눈에 보기</h3>
 <ul>
@@ -38,6 +38,7 @@
 <h4>B-1. 기기 안에만 저장되는 정보 (개발자에게 전송되지 않음)</h4>
 <ul>
 <li>게임 진행: 고른 나라, 나라 순위와 이번 시즌의 결과, 딴 메달과 딴 날짜, 종목마다의 내 최고 기록, 하던 대회(다시 켜면 이어 하기 위함), 처음 안내를 본 기록. 선수의 이름은 게임이 지어 주며, 이용자의 이름을 입력하는 칸은 없습니다</li>
+<li>별: 남은 별의 수, 다음 별이 차는 때, 달린 판과 별 광고를 본 횟수, 설명을 봤는지(별을 세는 데만 쓰고 보내지 않습니다)</li>
 <li>박수와 운동복: 모은 박수, 받은 운동복과 입은 옷, 오늘 후원 광고를 본 횟수(하루에 볼 수 있는 수를 세는 데만 씁니다)</li>
 <li>설정: 화면 언어, 효과음·음악·떨림·움직임 줄이기, 화질(이 폰에 맞는 단계를 찾은 결과 포함), 오류와 통계를 보낼지</li>
 <li>앱의 살림: 켠 횟수, 끝낸 종목 수, 평가 창과 업데이트 알림을 마지막으로 보여 준 때, 지난번에 앱이 끝난 때</li>
@@ -65,7 +66,7 @@
 </tr>
 <tr>
 <td>사용 통계 — Google Firebase Analytics</td>
-<td>앱 인스턴스 ID(앱 설치마다 붙는 무작위 번호 — 광고 ID 아님), 게임이 보내는 이벤트 여섯: ① 라운드에 나감(종목 번호·예선/준결승/결승 번호·대회 자리 번호·연습인지) ② 라운드가 끝남(앞의 값과 내 조의 등수·실격이나 기록 없음인지) ③ 종목이 끝남(종목 번호·대회 자리 번호·등수·몇째 시즌) ④ 시즌이 끝남(대회 자리 번호·위로 갔나 아래로 갔나) ⑤ 후원 광고를 끝까지 봤나 ⑥ 새 버전 알림을 눌렀나. 매개변수는 <strong>숫자뿐</strong>이며 <strong>고른 나라는 보내지 않습니다</strong>. 그 밖에 게임 언어, 앱 실행·세션, 기기 정보(기종·OS 버전·언어), 대략적 위치(국가·도시 수준 — 접속 주소로 Google 이 헤아림)</td>
+<td>앱 인스턴스 ID(앱 설치마다 붙는 무작위 번호 — 광고 ID 아님), 게임이 보내는 이벤트 열: ① 라운드에 나감(종목 번호·예선/준결승/결승 번호·대회 자리 번호·연습인지) ② 라운드가 끝남(앞의 값과 내 조의 등수·실격이나 기록 없음인지) ③ 종목이 끝남(종목 번호·대회 자리 번호·등수·몇째 시즌) ④ 시즌이 끝남(대회 자리 번호·위로 갔나 아래로 갔나) ⑤ 후원 광고를 끝까지 봤나 ⑥ 새 버전 알림을 눌렀나 ⑦~⑩ 별 하나를 씀(남은 별 수)·별이 다 떨어짐·별 광고를 끝까지 봄(별 수)·기다리기를 고름(남은 초). 매개변수는 <strong>숫자뿐</strong>이며 <strong>고른 나라는 보내지 않습니다</strong>. 그 밖에 게임 언어, 앱 실행·세션, 기기 정보(기종·OS 버전·언어), 대략적 위치(국가·도시 수준 — 접속 주소로 Google 이 헤아림)</td>
 <td>게임 개선(어디서 그만두는지, 어떤 종목이 너무 어려운지)과 광고가 지나치지 않은지 확인</td>
 <td>이벤트 단위 데이터 <strong>2개월</strong> 뒤 자동 삭제(개인을 알아볼 수 없는 합계 통계는 남을 수 있음)</td>
 </tr>
@@ -84,10 +85,11 @@
 </ul>
 <h3>C. 광고 (Google AdMob)</h3>
 <ul>
-<li><strong>보상형 광고(게임 안 이름 "후원")</strong>: 이용자가 단추를 눌러야만 나옵니다. 끝까지 보면 게임 안 박수를 받습니다. 자리는 둘입니다: 순위 화면(하루 4번까지)과 선수 방(하루 1번까지).</li>
+<li><strong>보상형 광고(게임 안 이름 "후원")</strong>: 이용자가 단추를 눌러야만 나옵니다. 끝까지 보면 단추에 적힌 게임 안 박수나 별을 받습니다. 자리는 셋입니다: 순위 화면(박수, 하루 4번까지)·선수 방(박수, 하루 1번까지)·별 창(별).</li>
+<li><strong>별</strong>: 달리는 한 판(예선·준결승·결승 저마다)에 별 하나를 씁니다. 별은 20분마다 하나씩 다섯 개까지 저절로 차고, 이용자가 고르면 보상형 광고를 끝까지 보고 다섯 개를 더(많아야 열 개까지) 받을 수 있습니다. 별은 살 수 없습니다.</li>
 <li><strong>배너 광고</strong>: 종목 고르기·선수 방·기록장 화면에만 나옵니다. 경기 중에는 나오지 않습니다.</li>
 <li><strong>전면 광고</strong>(저절로 화면을 덮는 광고)는 없습니다. 다른 광고 형식을 더하게 되면 이 방침에 먼저 적습니다.</li>
-<li>박수로 받는 운동복은 모습만 바꾸며 기록과 순위에는 영향이 없습니다. 광고를 하나도 보지 않아도 모든 종목을 끝까지 할 수 있고, 광고를 중간에 닫아도 잃는 것은 없습니다.</li>
+<li>박수로 받는 운동복은 모습만 바꾸며 기록과 순위에는 영향이 없습니다. 광고를 하나도 보지 않아도 별이 차기를 기다리면 모든 종목을 끝까지 할 수 있고, 광고를 중간에 닫아도 잃는 것은 없습니다.</li>
 <li>광고 요청은 모든 연령에 맞는 광고(최대 광고 콘텐츠 등급 G)로 제한하며, 아동 대상 서비스로 광고를 요청하지 않습니다.</li>
 <li><strong>동의가 필요한 지역</strong>: 광고를 불러오기 전에 Google 의 동의 창(UMP)을 보여 줍니다. 맞춤 광고는 이 동의 선택에 따르며, 선택에 따라 맞춤이 아닌 광고나 제한적 광고만 보이거나, 광고가 보이지 않을 수 있습니다. 광고가 보이지 않아도 게임은 그대로 진행됩니다.</li>
 <li><strong>게임 설정의 "광고 개인정보 설정"</strong>: 동의가 필요한 지역에서는 설정 → "광고 개인정보 설정"에서 언제든 Google 동의 창을 다시 열어 선택을 바꿀 수 있습니다. 설정 화면에는 모으는 것을 짧게 적은 "개인정보 처리방침" 화면도 있습니다.</li>
@@ -197,7 +199,7 @@
 </section>
 <section id="en">
 <h2>English</h2>
-<p><strong>Effective date: 2026-12-26</strong></p>
+<p><strong>Effective date: 2026-12-30</strong></p>
 <p>The developer of Summer Sports Champion (the "Game") explains in this policy what information the Game handles and how.</p>
 <h3>A. Summary</h3>
 <ul>
@@ -210,6 +212,7 @@
 <h4>B-1. Stored only on your device (never sent to the developer)</h4>
 <ul>
 <li>Game progress: the country you picked, the country ranking and this season's results, medals won and the dates you won them, your best mark in each event, the meet in progress (so you can continue it after reopening the Game), and which tips you have seen. Athlete names are made up by the Game; there is no field for your own name</li>
+<li>Stars: how many stars you have, when the next one refills, how many runs and star ads you have had, and whether you have seen the explanation (used only to count stars)</li>
 <li>Claps and kits: claps earned, kits you own and wear, and how many sponsor ads you watched today (used only to count the daily limit)</li>
 <li>Settings: display language, sound effects, music, vibration, reduced motion, picture quality (including the level found to suit this phone), and whether to send errors and statistics</li>
 <li>Housekeeping: number of launches, number of events finished, when the rating window and the update notice were last shown, and when the app last ended</li>
@@ -237,7 +240,7 @@
 </tr>
 <tr>
 <td>Usage statistics — Google Firebase Analytics</td>
-<td>App-instance ID (a random number per install — not the advertising ID) and six events sent by the Game: (1) a round starts (event number, heat/semi-final/final number, meet level number, whether it is practice), (2) a round ends (the same values plus your place in the heat and whether you were disqualified or had no mark), (3) an event ends (event number, meet level number, place, season number), (4) a season ends (meet level number, moved up or down), (5) whether a sponsor ad was watched to the end, (6) whether the new-version notice was tapped. Parameters are <strong>numbers only</strong>, and <strong>the country you picked is not sent</strong>. Also game language, app opens and sessions, device info (model, OS version, language) and approximate location (country/city level, estimated by Google from the connection)</td>
+<td>App-instance ID (a random number per install — not the advertising ID) and ten events sent by the Game: (1) a round starts (event number, heat/semi-final/final number, meet level number, whether it is practice), (2) a round ends (the same values plus your place in the heat and whether you were disqualified or had no mark), (3) an event ends (event number, meet level number, place, season number), (4) a season ends (meet level number, moved up or down), (5) whether a sponsor ad was watched to the end, (6) whether the new-version notice was tapped, (7)–(10) a star was used (stars left), stars ran out, a star ad was watched to the end (stars held), waiting was chosen (seconds left). Parameters are <strong>numbers only</strong>, and <strong>the country you picked is not sent</strong>. Also game language, app opens and sessions, device info (model, OS version, language) and approximate location (country/city level, estimated by Google from the connection)</td>
 <td>Improving the Game (where players stop, which events are too hard) and checking that ads are not too frequent</td>
 <td>Event-level data deleted automatically after <strong>2 months</strong> (aggregated statistics that cannot identify anyone may remain)</td>
 </tr>
@@ -256,10 +259,11 @@
 </ul>
 <h3>C. Ads (Google AdMob)</h3>
 <ul>
-<li><strong>Rewarded ads (called "Sponsor" in the Game)</strong>: shown only when you tap the button. Watching to the end gives you claps, the Game's own points. There are two places: the ranking screen (up to 4 a day) and the locker room (up to 1 a day).</li>
+<li><strong>Rewarded ads (called "Sponsor" in the Game)</strong>: shown only when you tap the button. Watching to the end gives you the claps or stars named on the button. There are three places: the ranking screen (claps, up to 4 a day), the locker room (claps, up to 1 a day) and the star window (stars).</li>
+<li><strong>Stars</strong>: each run (every heat, semi-final and final) uses one star. A star refills by itself every 20 minutes, up to five. If you choose to, you can watch a rewarded ad to the end for five more, up to ten in total. Stars cannot be bought.</li>
 <li><strong>Banner ads</strong>: shown only on the event list, locker room and records screens. Never during an event.</li>
 <li><strong>Interstitial ads</strong> (ads that cover the screen on their own) are not used. If other ad formats are added, they will be described in this policy first.</li>
-<li>Kits bought with claps change looks only, never results or rank. Every event can be played to the end without watching any ad, and closing an ad early never takes anything away.</li>
+<li>Kits bought with claps change looks only, never results or rank. Every event can be played to the end without watching any ad, by waiting for stars to refill, and closing an ad early never takes anything away.</li>
 <li>Ad requests are limited to content suitable for all ages (maximum ad content rating G), and the Game does not request ads as a child-directed service.</li>
 <li><strong>Regions that require consent</strong>: Google's consent form (UMP) is shown before ads load. Personalized ads follow your choices there; depending on them you may see only non-personalized or limited ads, or no ads at all. The Game works the same either way.</li>
 <li><strong>"Ad Privacy Settings" in the Game's settings</strong>: in regions that require consent, open Settings → "Ad Privacy Settings" at any time to reopen Google's consent form and change your choices. Settings also has a short "Privacy Policy" screen that sums up what is collected.</li>
