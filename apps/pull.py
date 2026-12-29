@@ -43,7 +43,7 @@ def candidates(repo, sub, lang):
     git = lambda *a: subprocess.run(["git", "-C", repo, *a], capture_output=True, text=True).stdout
     refs = git("for-each-ref", "--sort=-committerdate", "--format=%(refname)", "refs/remotes/origin/release").split() + ["refs/remotes/origin/main", "refs/remotes/origin/develop"]
     for ref in refs:
-        for path, tag in ((f"{sub}store/listing/{lang}.md", None), (f"{sub}store/listing.md", LANGS[lang][0])):
+        for path, tag in ((f"{sub}store/listing/{lang}.md", None), (f"{sub}store/listing.md", LANGS[lang][0]), (f"store/listing/{lang}.md", None)):      # 셋째 = Kotlin 앱, 스토어 글이 앱 폴더 밖
             got = entry(git("show", f"{ref}:{path}"), tag)
             if got:
                 yield got
