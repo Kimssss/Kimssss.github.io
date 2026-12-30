@@ -27,7 +27,7 @@ UI = {
 UI.update(json.load(open(D + "/ui.json", encoding="utf-8")))      # 나머지 언어(12-24 사용자 "이것도 다국어 필요해 os언어에 맞는걸로")
 WORDS = json.dumps({k: {"ui": UI[k], "apps": NAMES.get(k, {})} for k in UI}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 def card(r):
-    return f'''<a class="app" data-app="{r[0]}" href="https://play.google.com/store/apps/details?id=com.haeoreumzoo.{r[0]}"><img src="i/{r[0]}.png" alt="" width="72" height="72"><span class="t"><b data-en="{e(r[4])}">{e(r[2])}</b><small data-en="{e(r[5])}">{e(r[3])}</small></span><span class="go" data-en="Get">받기</span></a>'''
+    return f'''<a class="app" data-app="{r[0]}" href="https://play.google.com/store/apps/details?id=com.haeoreumzoo.{r[0]}&referrer=utm_source%3Dyoutube%26utm_medium%3Dapps_page"><img src="i/{r[0]}.png" alt="" width="72" height="72"><span class="t"><b data-en="{e(r[4])}">{e(r[2])}</b><small data-en="{e(r[5])}">{e(r[3])}</small></span><span class="go" data-en="Get">받기</span></a>'''
 sec = lambda i, ko, en: f'<section id="{i}"><h2 data-en="{en}">{ko}</h2>' + "\n".join(card(r) for r in rows if r[1] == i.rstrip("s")) + "</section>"
 open(D + "/index.html", "w", encoding="utf-8").write(f'''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
