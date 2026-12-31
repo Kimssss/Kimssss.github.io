@@ -61,6 +61,8 @@ footer{{color:var(--sub);font-size:.88rem;margin-top:30px}}
 </main><script>
 // 주소 끝 ?app=<앱> → 그 앱을 맨 위로(영상 댓글에서 온 사람). 모르는 이름이면 보통 화면.
 (function(){{var k=new URLSearchParams(location.search).get("app"),c=null;document.querySelectorAll(".app").forEach(function(n){{if(n.dataset.app===k)c=n}});if(c){{var p=document.getElementById("picked");p.appendChild(c);p.hidden=false;var m=document.querySelector("main");m.insertBefore(p,m.querySelector("nav"))}}}})();
+// 어디서 왔나: 주소의 utm_source(아는 이름만) → Play 링크의 referrer. 없거나 모르면 지금처럼 youtube. 인스타 소개 링크용(사용자 12-31)
+(function(){{var s=new URLSearchParams(location.search).get("utm_source");if(["instagram"].indexOf(s)<0)return;document.querySelectorAll(".app").forEach(function(n){{n.href=n.href.replace("utm_source%3Dyoutube","utm_source%3D"+s)+"%26utm_campaign%3D"+n.dataset.app}})}})();
 // 보는 사람 말로: 주소의 ?lang= → 폰·브라우저 언어. 그 말로 된 앱을 먼저 보이고, 그 말이 없는 앱은 영어로.
 var W={WORDS};
 function pick(langs){{for(var i=0;i<langs.length;i++){{var l=String(langs[i]).replace(/_/g,"-").toLowerCase(),a=l.split("-")[0];
