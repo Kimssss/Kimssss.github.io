@@ -24,13 +24,13 @@
 <nav><a href="#ko">한국어</a><a href="#en">English</a></nav>
 <section id="ko">
 <h2>한국어</h2>
-<p><strong>시행일: 2026-12-25</strong></p>
+<p><strong>시행일: 2026-12-31</strong></p>
 <p>해오름 동물원(이하 "게임")의 개발자(이하 "개발자")는 「개인정보 보호법」 등 관련 법령을 지키며, 이 방침으로 게임이 어떤 정보를 어떻게 다루는지 알려 드립니다.</p>
 <h3>A. 한눈에 보기</h3>
 <ul>
 <li>게임에는 회원 가입·로그인이 없고, 개발자가 운영하는 서버도 없습니다. 이름·이메일·전화번호·연락처·사진·정밀 위치를 묻거나 읽지 않습니다.</li>
 <li>게임 진행은 이용자의 기기 안에만 저장됩니다(B-1).</li>
-<li>다만 게임에 들어 있는 Google 의 도구가 인터넷으로 Google 에 정보를 보냅니다: <strong>광고(Google AdMob)</strong>, <strong>사용 통계(Firebase Analytics)</strong>, <strong>오류 보고(Firebase Crashlytics)</strong>. 아래에 무엇을, 왜, 얼마 동안 다루는지 적었습니다.</li>
+<li>다만 게임에 들어 있는 다음 도구가 인터넷으로 정보를 받습니다: <strong>광고(Google AdMob 과 광고 파트너 Unity Ads·Liftoff)</strong>, <strong>사용 통계(Firebase Analytics)</strong>, <strong>오류 보고(Firebase Crashlytics)</strong>. 아래에 무엇을, 왜, 얼마 동안 다루는지 적었습니다.</li>
 </ul>
 <h3>B. 처리하는 정보·목적·보유 기간</h3>
 <h4>B-1. 기기 안에만 저장되는 정보 (개발자에게 전송되지 않음)</h4>
@@ -40,7 +40,7 @@
 <li>게임이 만든 배경 음악 파일(다음 실행 때 빨리 불러오기 위한 것)</li>
 <li>보유 기간: 앱을 삭제할 때까지. 앱을 삭제하면 함께 지워지며, 기기 백업(클라우드 백업)에 넣지 않습니다.</li>
 </ul>
-<h4>B-2. Google 도구가 자동으로 수집하는 정보</h4>
+<h4>B-2. 게임에 든 도구가 자동으로 수집하는 정보</h4>
 <table>
 <thead>
 <tr>
@@ -56,6 +56,12 @@
 <td>광고 ID(Android 광고 ID), 기기 정보(기종·OS 버전·언어), IP 주소와 이로 추정한 대략적 위치, 광고 상호작용(본 광고·누른 광고), 앱 진단 정보, 동의 선택 값</td>
 <td>광고 제공·광고 성과 측정·부정 클릭 방지, 동의가 필요한 지역의 동의 관리</td>
 <td>Google 의 보관 정책에 따름(<a href="https://policies.google.com/technologies/retention">https://policies.google.com/technologies/retention</a>)</td>
+</tr>
+<tr>
+<td>광고 파트너 — C-2 의 표</td>
+<td>위 AdMob 과 같은 종류의 정보, 게임을 쓴 시간</td>
+<td>입찰·광고 제공·측정·부정 방지</td>
+<td>각 파트너의 개인정보처리방침에 따름</td>
 </tr>
 <tr>
 <td>사용 통계 — Firebase Analytics</td>
@@ -89,6 +95,31 @@
 <li><strong>그 밖의 지역</strong>: 동의 창 없이 광고가 나옵니다. 맞춤 광고를 원하지 않으면 기기 설정 → 개인정보 보호(또는 Google) → 광고에서 <strong>광고 ID 를 삭제</strong>하거나 재설정하세요. 광고 ID 를 지우면 맞춤 광고에 쓰이지 않습니다.</li>
 <li>광고 SDK 의 처리는 Google 개인정보처리방침과 "Google 이 파트너 사이트·앱의 정보를 사용하는 방식"(<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>)을 따릅니다. 개발자는 광고 회사로부터 이용자를 알아볼 수 있는 정보를 받지 않습니다.</li>
 </ul>
+<h3>C-2. 광고 파트너 (AdMob 미디에이션)</h3>
+<p>광고는 Google AdMob 이 고릅니다. AdMob 은 광고 한 번마다 Google 과 아래 광고 파트너(게임 버전에 따라 늘거나 줄 수 있으며, 바뀌면 이 표를 고칩니다)에게 동시에 값을 물어 가장 높은 값을 낸 곳의 광고를 보여 줍니다(입찰). 이를 위해 각 파트너의 SDK 가 게임 안에 들어 있고, 광고를 불러올 때 B-2 의 광고 항목과 같은 종류의 정보(광고 ID, 기기 정보, IP 주소와 대략적 위치, 광고 상호작용, 앱 진단 정보, 동의 선택 값)를 그 파트너가 받아 <strong>각자의 개인정보처리방침</strong>에 따라 처리합니다. 개발자는 파트너로부터 이용자를 알아볼 수 있는 정보를 받지 않습니다.</p>
+<table>
+<thead>
+<tr>
+<th>광고 파트너</th>
+<th>개인정보처리방침</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unity Ads</td>
+<td><a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a></td>
+</tr>
+<tr>
+<td>Liftoff Monetize (Vungle)</td>
+<td><a href="https://liftoff.io/privacy-policy/">https://liftoff.io/privacy-policy/</a></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>동의가 필요한 지역: 위 파트너도 Google 동의 창에서 고른 선택(IAB TCF·Google 추가 동의)을 그대로 따릅니다.</li>
+<li>미국 일부 주: 게임 안 Google 개인정보 메시지에서 "개인정보 판매·공유 거부"를 고르면, 게임이 그 선택을 각 파트너 SDK 에도 알립니다.</li>
+<li>모든 파트너 광고도 모든 연령에 맞는 광고로 제한하고 아동 대상 서비스로 요청하지 않습니다.</li>
+</ul>
 <h3>D. 사용 통계·오류 보고 (Firebase) — 동의와 거부</h3>
 <ul>
 <li><strong>동의가 필요한 지역</strong>: 게임이 처음 켜질 때 사용 통계(Analytics)는 켜진 채로 시작하고, Google 이 동의가 필요한 지역이라고 알려 주면 곧바로 끕니다. 첫 실행 때 보이는 Google 동의 창에서 동의한 뒤에만 다시 켜집니다(그 전 몇 초 동안의 첫 실행 기록은 보내질 수 있습니다). 거부하면 꺼진 채로 있고, 게임 기능에는 아무 차이가 없습니다. 위 "광고 개인정보 설정"에서 다시 바꿀 수 있습니다.</li>
@@ -96,7 +127,7 @@
 <li><strong>오류 보고(Crashlytics)</strong>: 앱의 안정성을 지키는 데 꼭 필요해 모든 지역에서 켜져 있습니다. 오류 내용과 기기 정보만 보내며, 90일 뒤 지워집니다. 원하지 않으면 앱을 삭제해 주세요.</li>
 </ul>
 <h3>E. 개인정보의 처리 위탁 및 국외 이전</h3>
-<p>개발자는 개인정보를 팔거나 제3자에게 제공하지 않습니다. 다만 아래와 같이 Google 이 처리하며, 정보는 대한민국 밖(미국 등 Google 의 전 세계 데이터 센터)으로 옮겨집니다.</p>
+<p>개발자는 개인정보를 팔거나 제3자에게 제공하지 않습니다. 다만 아래와 같이 Google 이 처리하며, 정보는 대한민국 밖(미국 등 Google 의 전 세계 데이터 센터)으로 옮겨집니다. 광고 파트너(C-2)는 광고를 불러올 때 각자의 방침에 따라 정보를 받아 처리하며, 그 정보는 각 파트너가 운영하는 나라(미국 등)로 옮겨질 수 있습니다.</p>
 <table>
 <thead>
 <tr>
@@ -107,15 +138,15 @@
 <tbody>
 <tr>
 <td>이전받는 자</td>
-<td>Google LLC (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA) · 개인정보 문의: <a href="https://support.google.com/policies/contact/general_privacy_form">https://support.google.com/policies/contact/general_privacy_form</a></td>
+<td>Google LLC (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA) · 개인정보 문의: <a href="https://support.google.com/policies/contact/general_privacy_form">https://support.google.com/policies/contact/general_privacy_form</a> / 광고 파트너: Unity Technologies SF (116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA · DPO@unity3d.com), Liftoff Mobile, Inc. — Vungle 포함 (555 Bryant Street, Suite 133, Palo Alto, CA 94301, USA · 문의는 그 회사 방침의 문의 난)</td>
 </tr>
 <tr>
 <td>이전되는 국가</td>
-<td>미국(및 Google 이 운영하는 다른 국가의 데이터 센터)</td>
+<td>미국(및 Google 과 각 광고 파트너가 운영하는 다른 국가의 데이터 센터 — Liftoff 의 주 데이터 센터: 미국·싱가포르·일본·독일)</td>
 </tr>
 <tr>
 <td>처리(위탁) 업무</td>
-<td>사용 통계·오류 보고(Firebase — 개발자를 대신해 처리) / 광고 제공·측정(AdMob — Google 이 자체 방침에 따라 처리)</td>
+<td>사용 통계·오류 보고(Firebase — 개발자를 대신해 처리) / 광고 제공·측정·부정 방지(Google AdMob·광고 파트너 — 각 회사가 자체 방침에 따라 처리)</td>
 </tr>
 <tr>
 <td>이전 항목</td>
@@ -127,7 +158,7 @@
 </tr>
 <tr>
 <td>보유·이용 기간</td>
-<td>사용 통계 2개월, 오류 보고 90일, 광고는 Google 보관 정책에 따름</td>
+<td>사용 통계 2개월, 오류 보고 90일, 광고는 Google 과 각 광고 파트너의 보관 정책에 따름</td>
 </tr>
 <tr>
 <td>거부 방법과 거부 시 영향</td>
@@ -137,7 +168,7 @@
 </table>
 <h3>F. 보유 기간과 파기</h3>
 <ul>
-<li>각 정보는 B 의 보유 기간이 지나면 Google 의 시스템에서 자동으로 지워집니다(사용 통계 2개월, 오류 보고 90일, 광고는 Google 보관 정책).</li>
+<li>각 정보는 B 의 보유 기간이 지나면 Google 의 시스템에서 자동으로 지워집니다(사용 통계 2개월, 오류 보고 90일). 광고 쪽 정보는 Google 과 각 광고 파트너의 보관 정책에 따라 지워집니다.</li>
 <li>기기 안 정보는 앱을 삭제하면 지워집니다. 개발자는 이 정보를 따로 보관하지 않습니다.</li>
 <li>개발자는 Firebase 콘솔에서 보는 통계를 내려받아 따로 보관하지 않으며, 보관하게 되면 개인을 알아볼 수 없는 합계만 둡니다.</li>
 <li>삭제 요청: dsangwoo@gmail.com 로 보내 주시면 30일 안에 답합니다. 개발자는 이름·연락처를 갖고 있지 않아 이메일만으로는 어느 기록이 요청하신 분의 것인지 가려내기 어렵습니다. 가려낼 수 있는 범위에서는 Firebase 의 사용자 데이터 삭제 기능으로 지우고, 가려낼 수 없으면 그 사실과 자동 삭제되는 때를 알려 드립니다. 광고 쪽 데이터는 Google 계정·기기 광고 설정에서 직접 관리하실 수 있습니다(<a href="https://myadcenter.google.com">https://myadcenter.google.com</a>).</li>
@@ -147,22 +178,22 @@
 <h3>H. 행태정보(광고 ID)의 수집·이용과 거부</h3>
 <ul>
 <li>수집하는 행태정보: 광고 ID, 광고 상호작용(본 광고·누른 광고), 앱 사용 기록</li>
-<li>수집 방법: 게임 안 광고 SDK(Google AdMob)가 광고를 불러올 때 자동으로 수집</li>
+<li>수집 방법: 게임 안 광고 SDK(Google AdMob 과 광고 파트너)가 광고를 불러올 때 자동으로 수집</li>
 <li>목적: 광고 제공·측정·부정 방지, 동의한 경우 맞춤 광고</li>
-<li>보유 기간: Google 보관 정책에 따름</li>
+<li>보유 기간: Google 과 각 광고 파트너의 보관 정책에 따름</li>
 <li>거부 방법: ① 기기 설정 → 개인정보 보호(또는 Google) → 광고 → 광고 ID 삭제 ② 동의가 필요한 지역은 게임 안 "광고 개인정보 설정"</li>
 </ul>
 <h3>I. 안전성 확보 조치</h3>
 <ul>
 <li>개발자 서버가 없어 개발자 쪽에 이용자 정보를 모아 두지 않습니다.</li>
-<li>Google 로 가는 모든 전송은 HTTPS(TLS)로 암호화됩니다.</li>
+<li>Google 과 광고 파트너로 가는 모든 전송은 HTTPS(TLS)로 암호화됩니다.</li>
 <li>Firebase·AdMob·Play Console 은 2단계 인증을 켠 개발자 계정으로만 들어가며, 다른 사람에게 접근 권한을 주지 않습니다.</li>
 <li>통계 이벤트는 정해 둔 목록에 있는 것만 보내며, 오류 보고의 기기 안 파일 경로는 가려서 보냅니다.</li>
 </ul>
 <h3>J. 아동</h3>
 <p>게임은 만 13세 이상을 대상으로 합니다. 한국에서는 만 14세 미만 아동의 개인정보 처리에 법정대리인의 동의가 필요하므로, 만 14세 미만은 게임을 이용하지 않도록 안내합니다. 만 14세 미만 아동의 정보가 처리된 사실을 알게 되면(법정대리인의 연락 등) 확인할 수 있는 범위에서 지체 없이 파기합니다.</p>
 <h3>K. 기기 권한</h3>
-<p>게임은 위치·카메라·마이크·연락처·저장소 권한을 요청하지 않습니다(게임 속 "카메라"는 게임 안 사진기입니다). 광고·통계 도구가 묻지 않는 일반 권한인 인터넷(INTERNET)·네트워크 상태(ACCESS_NETWORK_STATE)·광고 ID(AD_ID)·기본 전화 상태(READ_BASIC_PHONE_STATE — 기기 종류 수준, 전화번호·통화 기록은 읽지 않음)·화면 꺼짐 방지(WAKE_LOCK)·포그라운드 서비스(FOREGROUND_SERVICE)를 씁니다. 게임에는 앱 내 구매가 없습니다.</p>
+<p>게임은 위치·카메라·마이크·연락처·저장소 권한을 요청하지 않습니다(게임 속 "카메라"는 게임 안 사진기입니다). 광고·통계 도구가 묻지 않는 일반 권한인 인터넷(INTERNET)·네트워크 상태(ACCESS_NETWORK_STATE)·광고 ID(AD_ID)·기본 전화 상태(READ_BASIC_PHONE_STATE — 기기 종류 수준, 전화번호·통화 기록은 읽지 않음)·화면 꺼짐 방지(WAKE_LOCK)·포그라운드 서비스(FOREGROUND_SERVICE) 등을 씁니다. 게임에는 앱 내 구매가 없습니다.</p>
 <h3>L. 개인정보 보호책임자</h3>
 <table>
 <thead>
@@ -191,13 +222,13 @@
 <hr>
 <section id="en" lang="en">
 <h2>English</h2>
-<p><strong>Effective date: 2026-12-25</strong></p>
+<p><strong>Effective date: 2026-12-31</strong></p>
 <p>The developer of Haeoreum Zoo (the "Game") explains in this policy what information the Game handles and how.</p>
 <h3>A. Summary</h3>
 <ul>
 <li>The Game has no sign-up or login and no developer-run servers. It does not ask for or read your name, email, phone number, contacts, photos or precise location.</li>
 <li>Your game progress is stored only on your device (B-1).</li>
-<li>However, Google tools built into the Game send information to Google over the internet: <strong>ads (Google AdMob)</strong>, <strong>usage statistics (Firebase Analytics)</strong> and <strong>crash reports (Firebase Crashlytics)</strong>. What is handled, why and for how long is described below.</li>
+<li>However, these tools built into the Game receive information over the internet: <strong>ads (Google AdMob and its ad partners Unity Ads and Liftoff)</strong>, <strong>usage statistics (Firebase Analytics)</strong> and <strong>crash reports (Firebase Crashlytics)</strong>. What is handled, why and for how long is described below.</li>
 </ul>
 <h3>B. Information, purposes and retention</h3>
 <h4>B-1. Stored only on your device (never sent to the developer)</h4>
@@ -207,7 +238,7 @@
 <li>Background music files generated by the Game (to load faster next time)</li>
 <li>Retention: until you uninstall the app. Uninstalling deletes it; it is excluded from device (cloud) backups.</li>
 </ul>
-<h4>B-2. Collected automatically by Google tools</h4>
+<h4>B-2. Collected automatically by tools in the Game</h4>
 <table>
 <thead>
 <tr>
@@ -223,6 +254,12 @@
 <td>Advertising ID, device info (model, OS version, language), IP address and approximate location derived from it, ad interactions, app diagnostics, your consent choices</td>
 <td>Serving and measuring ads, fraud prevention, consent management where required</td>
 <td>Per Google's retention policy (<a href="https://policies.google.com/technologies/retention">https://policies.google.com/technologies/retention</a>)</td>
+</tr>
+<tr>
+<td>Ad partners — see the table in C-2</td>
+<td>The same kinds of information as AdMob above, and time spent in the Game</td>
+<td>Bidding, serving and measuring ads, fraud prevention</td>
+<td>Per each partner's privacy policy</td>
 </tr>
 <tr>
 <td>Usage statistics — Firebase Analytics</td>
@@ -257,6 +294,31 @@
 <li>The ad SDK is governed by the Google Privacy Policy and "How Google uses information from sites or apps that use our services" (<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>). The developer receives no information from the ad network that identifies you.</li>
 <li>The developer does not sell personal information. The ad SDK may use data for cross-context behavioral advertising; U.S. residents can opt out by deleting or resetting the advertising ID.</li>
 </ul>
+<h3>C-2. Ad partners (AdMob mediation)</h3>
+<p>Ads are chosen by Google AdMob. For each ad, AdMob asks Google and the ad partners below (the list may change between game versions; this table is updated when it does) for a price at the same time and shows the ad of the highest bidder (bidding). For this, each partner's SDK is included in the Game, and when an ad loads the partner receives the same kinds of information as listed for ads in B-2 (advertising ID, device info, IP address and approximate location, ad interactions, app diagnostics, your consent choices) and processes it under <strong>its own privacy policy</strong>. The developer receives no information from partners that identifies you.</p>
+<table>
+<thead>
+<tr>
+<th>Ad partner</th>
+<th>Privacy policy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unity Ads</td>
+<td><a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a></td>
+</tr>
+<tr>
+<td>Liftoff Monetize (Vungle)</td>
+<td><a href="https://liftoff.io/privacy-policy/">https://liftoff.io/privacy-policy/</a></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Regions that require consent: these partners follow the choices you make in Google's consent form (IAB TCF and Google Additional Consent).</li>
+<li>Certain U.S. states: if you choose to opt out of the sale or sharing of personal information in the Game's Google privacy message, the Game passes that choice to each partner SDK as well.</li>
+<li>Partner ads are also limited to content suitable for all ages, and are not requested as a child-directed service.</li>
+</ul>
 <h3>D. Usage statistics and crash reports (Firebase) — consent and opting out</h3>
 <ul>
 <li><strong>Regions that require consent</strong>: usage statistics (Analytics) are on when the Game first starts and are turned off as soon as Google reports that you are in a region that requires consent. They are turned on again only after you consent in Google's consent form shown at first launch (the first-launch record from the few seconds before that may be sent). If you decline, statistics stay off and the Game works exactly the same. You can change this under "Ad privacy settings". Legal basis: consent.</li>
@@ -264,10 +326,10 @@
 <li><strong>Crash reports (Crashlytics)</strong> are on in all regions because they are needed to keep the app stable. Legal basis: legitimate interest in app stability. Only error details and device info are sent, and they are deleted after 90 days. To stop them, uninstall the app.</li>
 </ul>
 <h3>E. Processors and international transfers</h3>
-<p>The developer does not sell or provide personal data to third parties. Data is processed by <strong>Google LLC</strong> (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA; privacy contact: <a href="https://support.google.com/policies/contact/general_privacy_form">https://support.google.com/policies/contact/general_privacy_form</a>) and transferred outside your country, including to the United States, continuously over encrypted (HTTPS) connections while you play. Firebase processes data on the developer's behalf; AdMob processes ad data under Google's own policies. Google relies on safeguards such as the EU-U.S. Data Privacy Framework and Standard Contractual Clauses for transfers from the EEA, UK and Switzerland.</p>
+<p>The developer does not sell or provide personal data to third parties. Data is processed by <strong>Google LLC</strong> (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA; privacy contact: <a href="https://support.google.com/policies/contact/general_privacy_form">https://support.google.com/policies/contact/general_privacy_form</a>) and transferred outside your country, including to the United States, continuously over encrypted (HTTPS) connections while you play. Firebase processes data on the developer's behalf; AdMob processes ad data under Google's own policies. Ad partners (C-2) receive and process ad data under their own policies: <strong>Unity Technologies SF</strong> (116 New Montgomery Street, Suite 200, San Francisco, CA 94105, USA; DPO@unity3d.com) and <strong>Liftoff Mobile, Inc.</strong>, including Vungle (555 Bryant Street, Suite 133, Palo Alto, CA 94301, USA; contact details are in its policy). That data may be transferred to the countries where they operate, such as the United States (Liftoff's main data centers: United States, Singapore, Japan and Germany). Google relies on safeguards such as the EU-U.S. Data Privacy Framework and Standard Contractual Clauses for transfers from the EEA, UK and Switzerland.</p>
 <h3>F. Retention and deletion</h3>
 <ul>
-<li>Data is deleted automatically from Google's systems after the periods in B (statistics 2 months, crash reports 90 days, ads per Google's retention policy).</li>
+<li>Data is deleted automatically from Google's systems after the periods in B (statistics 2 months, crash reports 90 days). Ad data is deleted under the retention policies of Google and each ad partner.</li>
 <li>On-device data is deleted when you uninstall the app. The developer keeps no separate copy; if statistics are ever exported, only aggregates that cannot identify anyone are kept.</li>
 <li>Deletion requests: email dsangwoo@gmail.com and we will reply within 30 days. Because the developer holds no names or contact details, an email alone usually cannot be matched to specific records. Where records can be identified they are deleted with Firebase's user-data deletion tools; otherwise we will tell you so and when the data will be deleted automatically. Ad data can be managed directly in your Google account and device ad settings (<a href="https://myadcenter.google.com">https://myadcenter.google.com</a>).</li>
 </ul>
@@ -276,14 +338,14 @@
 <h3>H. Security</h3>
 <ul>
 <li>There are no developer servers, so no user data is gathered on the developer's side.</li>
-<li>All transfers to Google are encrypted with HTTPS (TLS).</li>
+<li>All transfers to Google and the ad partners are encrypted with HTTPS (TLS).</li>
 <li>Firebase, AdMob and Play Console are accessed only through the developer's accounts protected by two-step verification; no one else is given access.</li>
 <li>Only a fixed list of statistics events is sent, and on-device file paths are masked in crash reports.</li>
 </ul>
 <h3>I. Children</h3>
 <p>The Game is intended for users aged 13 and over and is not directed at children. If we learn that data of a child under 13 (or under the age of digital consent in your country; under 14 in Korea) has been processed, we will delete it to the extent it can be identified.</p>
 <h3>J. Device permissions</h3>
-<p>The Game does not request location, camera, microphone, contacts or storage permissions (the "camera" in the Game is an in-game camera). The ad and statistics tools use normal, non-prompted permissions: INTERNET, ACCESS_NETWORK_STATE, AD_ID, READ_BASIC_PHONE_STATE (device-type level only; it does not read your phone number or call log), WAKE_LOCK and FOREGROUND_SERVICE. The Game has no in-app purchases.</p>
+<p>The Game does not request location, camera, microphone, contacts or storage permissions (the "camera" in the Game is an in-game camera). The ad and statistics tools use normal, non-prompted permissions such as INTERNET, ACCESS_NETWORK_STATE, AD_ID, READ_BASIC_PHONE_STATE (device-type level only; it does not read your phone number or call log), WAKE_LOCK and FOREGROUND_SERVICE. The Game has no in-app purchases.</p>
 <h3>K. Contact</h3>
 <p>Privacy officer: Haeoreum Zoo Developer (individual developer) · dsangwoo@gmail.com</p>
 <h3>L. Changes to this policy</h3>
